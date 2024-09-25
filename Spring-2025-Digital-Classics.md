@@ -4,7 +4,15 @@ Organised by Gabriel Bodard (University of London) and Katharine Shields (King's
 
 ### Programme
 
-* tba
+* Thu, January 16, 2025: Finding free classical texts (Monica Berti, Gabriel Bodard, Katharine Shields)
+* Thu, January 23, 2025: tba
+* Thu, January 30, 2025: tba
+* Thu, February 6, 2025: tba
+* Thu, February 13, 2025: tba
+* Thu, February 27, 2025: tba
+* Thu, March 6, 2025: tba
+* Thu, March 13, 2025: tba
+* Thu, March 20, 2025: tba
 
 ### Introductory readings
 
