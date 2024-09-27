@@ -1,18 +1,20 @@
 ## Sunoikisis Digital Classics spring 2025 programme
 
-Organised by Gabriel Bodard (University of London) and Katharine Shields (King's College London)
+Organised by Gabriel Bodard (University of London) and Katharine Shields (King's College London).
+
+All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET (week 2 on Wednesday).
 
 ### Programme
 
-* Thu, January 16, 2025: Finding free classical texts (Monica Berti, Gabriel Bodard, Katharine Shields)
-* Thu, January 23, 2025: Preparing texts and data cleaning (Jonathan Blaney, Gabriel Bodard, Katharine Shields)
-* Thu, January 30, 2025: Working with Egyptian texts (Franziska Naether, …)
-* Thu, February 6, 2025: Digital editions of inscriptions and papyri (Gabriel Bodard, Marta Fogagnolo)
-* Thu, February 13, 2025: Working with Wikipedia (Gabriel Bodard, Kate Cook, Richard Nevell, Katharine Shields)
-* Thu, February 27, 2025: Analysing and visualising texts (Kaspar Beelen, Gabriel Bodard, Megan Bushnell)
-* Thu, March 6, 2025: Working with Cuneiform texts (Seraina Nett, Émilie Page-Peron, Rune Rattenborg, Katharine Shields)
-* Thu, March 13, 2025: Text alignment (Megan Bushnell, Chiara Palladino, Farnoosh Shamsian)
-* Thu, March 20, 2025: Papyrological texts and linguistic research (Marja Vierros, Polina Yordanova)
+1. Thursday, January 16, 2025: Finding free classical texts (Monica Berti, Gabriel Bodard, Katharine Shields)
+1. **Wednesday**, January 22, 2025: Preparing texts and data cleaning (Jonathan Blaney, Gabriel Bodard, Katharine Shields)
+1. Thursday, January 30, 2025: Working with Egyptian texts (Franziska Naether, …)
+1. Thursday, February 6, 2025: Digital editions of inscriptions and papyri (Gabriel Bodard, Marta Fogagnolo)
+1. Thursday, February 13, 2025: Working with Wikipedia (Gabriel Bodard, Kate Cook, Richard Nevell, Katharine Shields)
+1. Thursday, February 27, 2025: Analysing and visualising texts (Kaspar Beelen, Gabriel Bodard, Megan Bushnell)
+1. Thursday, March 6, 2025: Working with Cuneiform texts (Seraina Nett, Émilie Page-Peron, Rune Rattenborg, Katharine Shields)
+1. Thursday, March 13, 2025: Text alignment (Megan Bushnell, Chiara Palladino, Farnoosh Shamsian)
+1. Thursday, March 20, 2025: Papyrological texts and linguistic research (Marja Vierros, Polina Yordanova)
 
 ### Introductory readings
 
