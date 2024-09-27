@@ -9,10 +9,10 @@ Organised by Gabriel Bodard (University of London) and Katharine Shields (King's
 * Thu, January 30, 2025: Working with Egyptian texts (Franziska Naether, …)
 * Thu, February 6, 2025: Digital editions of inscriptions and papyri (Gabriel Bodard, Marta Fogagnolo)
 * Thu, February 13, 2025: Working with Wikipedia (Gabriel Bodard, Kate Cook, Richard Nevell, Katharine Shields)
-* Thu, February 27, 2025: Analysing and visualising texts (Kaspar Beelen, Gabriel Bodard, Megan Bucknell)
-* Thu, March 6, 2025: Working with Cuneiform texts (Seraina 
-* Thu, March 13, 2025: tba
-* Thu, March 20, 2025: tba
+* Thu, February 27, 2025: Analysing and visualising texts (Kaspar Beelen, Gabriel Bodard, Megan Bushnell)
+* Thu, March 6, 2025: Working with Cuneiform texts (Seraina Nett, Émilie Page-Peron, Rune Rattenborg, Katharine Shields)
+* Thu, March 13, 2025: Text alignment (Megan Bushnell, Chiara Palladino, Farnoosh Shamsian)
+* Thu, March 20, 2025: Papyrological texts and linguistic research (Marja Vierros, Polina Yordanova)
 
 ### Introductory readings
 
