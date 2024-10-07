@@ -12,7 +12,7 @@
 
 ## Outline
 
-* …
+This sessions introduces theory and practice of various digital methods for the exploration, analysis and visualisation of historical texts. We begin with theoretical discussion of quantitative, stylistic and computational linguistic approaches to text analysis, defining terms, some history of the discipline, and an overview of tools and codebases available. The second half of the session is a practical demonstration of using the [Voyant Tools](https://voyant-tools.org/) reading and analysis environment, showing examples in English, Latin and Greek and some of the visulaisation modules in Voyant. We end with a suggested exercise for students to take away and try in their own time, and a general discussion.
 
 ## Required readings
 
@@ -23,7 +23,7 @@
 
 * Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018. Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
 * Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
-
+* Geoffrey Rockwell & Stéfan Sinclair. 2016. _Hermeneutica. Computer-Assisted Interpretation in the Humanities_. Cambridge, Massachusetts, MIT Press. Companion website: http://hermeneuti.ca/.
 
 ## Resources
 
