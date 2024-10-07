@@ -21,7 +21,9 @@
 
 ## Further readings
 
-* …
+* Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018. Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
+* Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
+
 
 ## Resources
 
