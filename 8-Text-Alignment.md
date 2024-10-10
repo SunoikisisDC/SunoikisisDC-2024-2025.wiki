@@ -39,7 +39,7 @@ In the second part of the session, we will explore different ways in which align
 
 ## Resources
 
-* …
+* Bibliotheca Augustana: https://www.hs-augsburg.de/~harsch/a_index.html#fr
 
 ## Exercise
 
