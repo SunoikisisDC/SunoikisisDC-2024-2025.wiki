@@ -12,7 +12,7 @@
 
 ## Outline
 
-* …
+This session introduces and discusses some of the main sources of free and open classical texts in digital formats. Resources range from curated and highly structured, encoded corpora such as the Scaife Viewer and Diorisis Corpus, through catalogues of available texts and archives of digitised public domain books, to sophisticated workflows for optical character recognition (OCR) of ancient languages. 
 
 ## Required readings
 
@@ -21,11 +21,25 @@
 
 ## Further readings
 
-* …
+* Alison Babeu. 2019. "The Perseus Catalog: of FRBR, Finding Aids, Linked Data, and Open Greek and Latin". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter Saur. Pp. 53-72. DOI: https://doi.org/10.1515/9783110599572-005
+* Andrew Hardie. 2014. "Modest XML for Corpora: Not a standard, but a suggestion." _ICAME Journal_ 38. DOI: https://doi.org/10.2478/icame-2014-0004
+* Samuel J. Huskey. 2019. "The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts." In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 19–33. DOI: https://doi.org/10.1515/9783110599572-003
+* B. McGillivray & A. Vatri. 2018. "The Diorisis Ancient Greek Corpus." _Research Data Journal for the Humanities and Social Sciences_ 3.1, 55–65. DOI: https://doi.org/10.1163/24523666-01000013.
+* Leonard Muellner. 2019. "The Free First Thousand Years of Greek". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 7-18. DOI https://doi.org/10.1515/9783110599572-002
+* Bruce Robertson. 2019. "Optical Character Recognition for Classical Philology." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 117–136. DOI: https://doi.org/10.1515/9783110599572-008
 
 ## Resources
 
-* …
+* [PerseusDL](https://github.com/PerseusDL)
+* [The Perseus Catalog](https://catalog.perseus.org/)
+* [Scaife Viewer Library](https://scaife.perseus.org/library/)
+* [Digital Latin Library](https://digitallatin.org/)
+* [Vicifons](https://la.wikisource.org/wiki/Pagina_prima) (Latin Wikisource); [Βικιθήκη](https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1_%CE%A3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%B1) (Ancient Greek texts in Wikisource)
+* [Gutenberg (Latin)](https://www.gutenberg.org/browse/languages/la) and [Gutenberg (Ancient Greek)](https://www.gutenberg.org/browse/languages/grc)
+* [Latin texts in HathiTrust](https://catalog.hathitrust.org/Search/Home?adv=1&setft=true&ft=ft&fqor-language%5B%5D=Latin)
+* [Latin e-books in Internet Archive](https://archive.org/details/texts?and%5B%5D=language%3A%22Latin%22)
+* [Diorisis Ancient Greek Corpus](http://hdl.handle.net/11372/LRT-4769)
+* [LACE](http://heml.mta.ca/lace/index.html) (OCRed Greek texts)
 
 ## Exercise
 
