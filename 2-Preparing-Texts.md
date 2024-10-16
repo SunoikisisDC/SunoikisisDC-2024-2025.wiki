@@ -12,7 +12,7 @@
 
 ## Outline
 
-* …
+This session following from the [preceding one](1-Finding-Texts) on sources of open texts, with a discussion of the importance of text cleaning and data preparation to any digital analysis or other process. We consider different processes that are more or less tolerant of "messy" texts, including poor OCR and similar artefacts, and highlight the importance of including a realistic level of text preparation in your project planning budget. We look at a few options for cleaning and repairing large quantities of text, before offering a simple tutorial to regular expressions, which can be used to remove repetitive and predictable unwanted features across one or multiple texts, including at massive scale.
 
 ## Required readings
 
@@ -25,8 +25,23 @@
 
 ## Resources
 
-* …
+* Brief intro to [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression) at Wikipedia
+* [Regex tutorial](https://regexone.com/) from RegexOne
+* [Understanding Regular Expressions](https://programminghistorian.org/en/lessons/understanding-regular-expressions) (at Programming Historian)
+* [Regex cheatsheet](https://cheatography.com/davechild/cheat-sheets/regular-expressions/) or [Quick start](https://www.rexegg.com/regex-quickstart.html)
 
 ## Exercise
 
-tba
+For this exercise, you will need a text editor that handless Regular Expressions. For example the free [Atom](https://atom-editor.cc/) or [VisualStudioCode](https://code.visualstudio.com/) editors, or [SublimeText](https://www.sublimetext.com/) with a free trial period.
+
+1. Work through a Regular Expressions tutorial (e.g. [RegexOne](https://regexone.com/); [Programming Historian](https://programminghistorian.org/en/lessons/understanding-regular-expressions)) until you understand the basic syntax.
+1. Find a Greek or Latin text that interests you in [Vicifons](https://la.wikisource.org/wiki/Pagina_prima), [Βικιθήκη](https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1_%CE%A3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%B1), or [Gutenberg (Latin)](https://www.gutenberg.org/browse/languages/la), [Gutenberg (Ancient Greek)](https://www.gutenberg.org/browse/languages/grc). Copy the plain text into a blank window in your text editor.
+1. Use Regex to remove any non-text artefacts (line or chapter numbers, notes, annotations, etc.) from the text.
+1. At each step, make a careful note of what you have done, and think about what features you may inadvertently lose through this process. (E.g. numbers that are part of the text; bracketed passages that are not annotations.)
+
+**Optional exercise**
+
+1. Download a linguistically annotated text, either from the Diorisis corpus, or from the [Perseus Ancient Greek and Latin Treebank](https://github.com/PerseusDL/treebank_data) (e.g. [Aesop 1–8](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/AGDT2/corpus/stableannotations/Aesop/Aesop_1-8/text_1st_annotator_1-8.xml) (direct link; right-click to download)).
+1. Using the advanced Regex methods you have learnt, (a) create a list of _only_ the lemmas in this text, and save as a new file; (b) create a list of only the original forms in this text, and save as a new file.
+1. Is there any other information you might have lost from these files? Can you think of a way to retain punctuation, for example? Could you get rid of those multiple line breaks between each word? (Or only some of them, as otherwise your text has become one long paragraph!) 
+1. Keep a careful note of all processes, and be prepared to report your results back to class.
