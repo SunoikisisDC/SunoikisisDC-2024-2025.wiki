@@ -12,10 +12,7 @@
 
 ## Outline
 
-- papyrology + linguistics - focus on treebanking to produce data
-- theoretical overview + e.g. projects and tools
-- concrete case studies PapyGreek: variations in post-Class Gk morph+syntax and word order in documentary papyri
-- PapyGreek + KTB
+This session discusses linguistic approaches to studying the language and text of ancient papyri, in particular on the use of Treebanks (texts digitally encoded with morphological and syntactic annotations). We begin with a theoretical overview of the topic, the kinds of research questions that these methods may be applied to, and some examples of recent projects and tools for digital analysis of ancient Greek Treebanks. We then focus on two main case studies, projects looking at variations in post-classical Greek through morphology and syntax, and on word order in documentary papyri, respectively. We end with a demonstration and proposed exercise involving two major recent tools: [PapyGreek Search](https://papygreek.com/search) and [KilnTreebank](https://gitlab.com/polinayordanova/kilntreebank).
 
 ## Required readings
 
@@ -24,11 +21,25 @@
 
 ## Further readings
 
-* …
+* Marja Vierros & Polina Yordanova. 2022. “Querying Syntactic Constructions in Ancient Greek Parsed Corpora: A Case Study on the Genitive Absolute in Literature and Documentary Papyri.” _Classics@_ 20. Available: https://classics-at.chs.harvard.edu/querying-syntactic-constructions-in-ancient-greek-parsed-corpora-a-case-study-on-the-genitive-absolute-in-literature-and-documentary-papyri/
+* Mambrini, F. 2016. "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
+* Classics@ volume 20: _Digital Text Analysis of Greek and Latin sources; Methods, Tools, Perspectives._. Available: https://classics-at.chs.harvard.edu/volume/classics20-digital-text-analysis-of-greek-and-latin-sources/
+* Dell'Oro, Francesca, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
+* Keersmaekers, Alek. 2021. “The GLAUx corpus: methodological issues in designing a long-term, diverse, multi-layered corpus of Ancient Greek.” _Proceedings of the 2nd International Workshop on Computational Approaches to Historical Language Change 2021_, 39–50. Association for Computational Linguistics. Available: https://aclanthology.org/2021.lchange-1.6 
+* Passarotti, Marco. 2019. "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
+* Vierros, M. 2018. Linguistic Annotation of the Digital Papyrological Corpus: Sematia. In Nicola Reggiani (Editor), Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri (pp. 105–118). Berlin, Boston: De Gruyter. Available: https://doi.org/10.1515/9783110547450-006
+
+## Treebanking Guidelines:
+
+* Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3).[ Available: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf](https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf) (only p. 3-21; 24; 26)
+* Celano, Giuseppe G.A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. Available:  https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only Chapter 3, including analysis of the hyperlinked examples)
 
 ## Resources
-
-* …
+* [Treebanking overview](https://wiki.digitalclassicist.org/Treebanking)
+* [Pedalion project](https://en.pedalion.org/)
+* [PapyGreek](https://papygreek.com/)
+* [Arethusa](https://www.perseids.org/tools/arethusa/app/#/) at Perseids
+* [Glaux](https://glaux.be/index.php)
 
 ## Exercise
 
