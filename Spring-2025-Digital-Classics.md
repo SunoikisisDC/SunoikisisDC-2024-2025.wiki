@@ -2,12 +2,12 @@
 
 Organised by Gabriel Bodard (University of London) and Katharine Shields (King's College London).
 
-All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET (week 2 on Wednesday).
+All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 
 ### Programme
 
 1. Thursday, January 16, 2025: [Finding free classical texts](1-Finding-Texts) (Monica Berti, Gabriel Bodard, Katharine Shields)
-1. **Wednesday**, January 22, 2025: [Preparing texts and data cleaning](2-Preparing-Texts) (Jonathan Blaney, Gabriel Bodard, Katharine Shields)
+1. Thursday, January 23, 2025: [Preparing texts and data cleaning](2-Preparing-Texts) (Jonathan Blaney, Gabriel Bodard, Katharine Shields)
 1. Thursday, January 30, 2025: [Working with Egyptian texts](3-Egyptian-Texts) (Eliese-Sophia Lincke, Franziska Naether)
 1. Thursday, February 6, 2025: [Digital editions of inscriptions and papyri](4-EpiDoc) (Gabriel Bodard, Marta Fogagnolo)
 1. Thursday, February 13, 2025: [Working with Wikipedia](5-Wikipedia) (Gabriel Bodard, Kate Cook, Richard Nevell, Katharine Shields)
