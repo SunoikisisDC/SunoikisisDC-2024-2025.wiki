@@ -21,6 +21,7 @@
 
 ## Further readings
 
+* Allfrey, F., Moore, L. & Nevell, R. 2024. "Forging the medieval on Wikipedia." _Postmedieval_ 15, 549–580. DOI: https://doi.org/10.1057/s41280-024-00321-6
 * …
 
 ## Resources
