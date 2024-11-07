@@ -21,6 +21,7 @@ This session following from the [preceding one](1-Finding-Texts) on sources of o
 
 ## Further readings
 
+* B. McGillivray & A. Vatri. 2018. "The Diorisis Ancient Greek Corpus." _Research Data Journal for the Humanities and Social Sciences_ 3.1, 55–65. DOI: https://doi.org/10.1163/24523666-01000013.
 * …
 
 ## Resources
