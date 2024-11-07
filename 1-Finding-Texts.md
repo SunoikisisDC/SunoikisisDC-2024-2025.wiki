@@ -22,6 +22,7 @@ This session introduces and discusses some of the main sources of free and open 
 ## Further readings
 
 * Alison Babeu. 2019. "The Perseus Catalog: of FRBR, Finding Aids, Linked Data, and Open Greek and Latin". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter Saur. Pp. 53-72. DOI: https://doi.org/10.1515/9783110599572-005
+* Gabriel Bodard & Juan Garcés. 2009. "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland ed. _Text Editing, Print, and the Digital World._ Routledge. Pp. 84-98. Available: https://blog.stoa.org/files/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
 * Andrew Hardie. 2014. "Modest XML for Corpora: Not a standard, but a suggestion." _ICAME Journal_ 38. DOI: https://doi.org/10.2478/icame-2014-0004
 * Samuel J. Huskey. 2019. "The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts." In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 19–33. DOI: https://doi.org/10.1515/9783110599572-003
 * B. McGillivray & A. Vatri. 2018. "The Diorisis Ancient Greek Corpus." _Research Data Journal for the Humanities and Social Sciences_ 3.1, 55–65. DOI: https://doi.org/10.1163/24523666-01000013.
