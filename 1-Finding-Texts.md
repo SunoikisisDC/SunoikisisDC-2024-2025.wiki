@@ -35,12 +35,12 @@ This session introduces and discusses some of the main sources of free and open 
 * [The Perseus Catalog](https://catalog.perseus.org/)
 * [Scaife Viewer Library](https://scaife.perseus.org/library/)
 * [Digital Latin Library](https://digitallatin.org/)
+* [Diorisis Ancient Greek Corpus](http://hdl.handle.net/11372/LRT-4769)
+* [LACE](http://heml.mta.ca/lace/index.html) (OCRed Greek texts)
 * [Vicifons](https://la.wikisource.org/wiki/Pagina_prima) (Latin Wikisource); [Βικιθήκη](https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1_%CE%A3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%B1) (Ancient Greek texts in Wikisource)
 * [Gutenberg (Latin)](https://www.gutenberg.org/browse/languages/la) and [Gutenberg (Ancient Greek)](https://www.gutenberg.org/browse/languages/grc)
 * [Latin texts in HathiTrust](https://catalog.hathitrust.org/Search/Home?adv=1&setft=true&ft=ft&fqor-language%5B%5D=Latin)
 * [Latin e-books in Internet Archive](https://archive.org/details/texts?and%5B%5D=language%3A%22Latin%22)
-* [Diorisis Ancient Greek Corpus](http://hdl.handle.net/11372/LRT-4769)
-* [LACE](http://heml.mta.ca/lace/index.html) (OCRed Greek texts)
 
 ## Exercise
 
