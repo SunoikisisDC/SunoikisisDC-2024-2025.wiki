@@ -21,6 +21,7 @@ This session following from the [preceding one](1-Finding-Texts) on sources of o
 
 ## Further readings
 
+* T. Blanke, M. Hedges & S. Rajbhandari. 2013. "Towards a Virtual Data Centre for Classics." In S. Dunn & S. Mahony, ed., _The Digital Classicist 2013._ BICS Supplement 122. Pp. 81–90. Available: https://library.oapen.org/handle/20.500.12657/39396
 * B. McGillivray & A. Vatri. 2018. "The Diorisis Ancient Greek Corpus." _Research Data Journal for the Humanities and Social Sciences_ 3.1, 55–65. DOI: https://doi.org/10.1163/24523666-01000013.
 * …
 
