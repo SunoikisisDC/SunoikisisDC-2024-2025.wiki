@@ -22,6 +22,7 @@ This session introduces basic digital tools and instruments used to decipher and
 ## Further readings
 
 * …
+* S. Polis & V. Razanajao. 2016. "Ancient Egyptian Texts in Context: Towards a conceptual data model (the THOT data model – TDM)." _Bulletin of the Institute of Classical Studies_ 59: 24-41. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12036.x
 
 ## Resources
 
