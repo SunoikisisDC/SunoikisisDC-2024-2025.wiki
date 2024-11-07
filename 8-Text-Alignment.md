@@ -27,7 +27,6 @@ In the second part of the session, we will explore different ways in which align
 
 ## Further readings
 
-* https://wiki.digitalclassicist.org/Translation_alignment
 * Tariq Yousef, Chiara Palladino, and Farnoosh Shamsian. 2023. [Classical Philology in the Time of AI: Exploring the Potential of Parallel Corpora in Ancient Language](https://aclanthology.org/2023.alp-1.21). In Proceedings of the Ancient Language Processing Workshop, pages 179–192, Varna, Bulgaria. INCOMA Ltd., Shoumen, Bulgaria.
 * Palladino, C., Shamsian, F. & Yousef, T., (2022) “Using Parallel Corpora to Evaluate Translations of Ancient Greek Literary Texts. An Application of Text Alignment for Digital Philology Research”, *Journal of Computational Literary Studies* 1(1). Available: https://doi.org/10.48694/jcls.100
 * Bushnell, M. (2021). "Reconstructing Gavin Douglas’s Translation Practice in the Eneados Using a Corpus Linguistic-Based Method", DHBenelux 3, pp. 1-25. Available: https://journal.dhbenelux.org/journal/issues/003/article-16-Bushnell.pdf.
@@ -35,11 +34,11 @@ In the second part of the session, we will explore different ways in which align
 * C. Palladino, M. Foradi, T. Yousef (2021). "Translation alignment for Historical Language Learning. A case study." _DHQ_ 15.3. Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html
 * T. Yousef, Translation Alignment Applied to Classical Languages (2023). PhD Thesis, University of Leipzig. Available: http://dx.doi.org/10.13140/RG.2.2.15623.57764.
 
-
-
 ## Resources
 
 * Bibliotheca Augustana: https://www.hs-augsburg.de/~harsch/a_index.html#fr
+* "Translation Alignment" in the _Digital Classicist Wiki_. https://wiki.digitalclassicist.org/Translation_alignment
+* [Ugarit iAligner](https://ugarit.ialigner.com/)
 
 ## Exercise
 
