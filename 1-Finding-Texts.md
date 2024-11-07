@@ -21,6 +21,7 @@ This session introduces and discusses some of the main sources of free and open 
 
 ## Further readings
 
+* B. Almas & M.-C. Beaulieu. 2016. "The Perseids Platform: Scholarship for all!" In: Romanello M. & Bodard G (eds.), _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. DOI: https://doi.org/10.5334/bat.j
 * Gabriel Bodard & Juan Garcés. 2009. "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland ed. _Text Editing, Print, and the Digital World._ Routledge. Pp. 84-98. Available: https://blog.stoa.org/files/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
 * Andrew Hardie. 2014. "Modest XML for Corpora: Not a standard, but a suggestion." _ICAME Journal_ 38. DOI: https://doi.org/10.2478/icame-2014-0004
 * Samuel J. Huskey. 2019. "The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts." In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 19–33. DOI: https://doi.org/10.1515/9783110599572-003
