@@ -22,7 +22,13 @@ This session introduces the community-edited Wikimedia ecosystem, especially Wik
 ## Further readings
 
 * Allfrey, F., Moore, L. & Nevell, R. 2024. "Forging the medieval on Wikipedia." _Postmedieval_ 15, 549–580. DOI: https://doi.org/10.1057/s41280-024-00321-6
-* …
+* Blumenkron, A., Goodall, A. & Panesar, L. 2022. "Decolonising Wikipedia: opportunities for digital knowledge activism." _Spark: UAL Creative Teaching and Learning Journal_ 5.1, 95-100. Available: https://sparkjournal.arts.ac.uk/index.php/spark/article/view/159
+* Dunn, S. & Hedges, M. 2013. "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
+* Jones, Lori & Nevell, Richard. 2016. "Plagued by doubt and viral misinformation: the need for evidence-based use of historical disease images", _Lancet Infectious Diseases_ 16 (10) https://doi.org/10.1016/S1473-3099(16)30119-0, open access at https://ore.exeter.ac.uk/repository/handle/10871/27873 (A case study of how information can spread online, and the role of crowd-sourcing in verifying and correcting information)
+* Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://hcommons.org/deposits/item/hc:23429/
+* Mahony, S., 2011. “Research communities and open collaboration: the example of the Digital Classicist wiki.” _Digital Medievalist_ 6. Available: http://doi.org/10.16995/dm.26
+* Moore, Lucy & Nevell, Richard. 2021. "Race, gender, and Wikipedia: how the global encyclopaedia deals with inequality" _Bulletin of the History of Archaeology_ 31 (1) http://doi.org/10.5334/bha-660 (A short piece in a special edition about inequality and race in the histories of archaeology)
+* Martin Poulter & Waqas Ahmed. 2021. "Representation of Non-Western Cultural Knowledge on Wikipedia: The Case of the Visual Arts" (preprint). Available: https://www.preprints.org/manuscript/202104.0770/v1
 
 ## Resources
 
