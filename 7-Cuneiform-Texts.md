@@ -21,7 +21,8 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
 
 ## Further readings
 
-* …
+* Rattenborg, Rune, Carolin Johannsson, Gustav Ryberg Smidt, Jakob Andersson, and Seraina Nett. 2021. “An Open Access Index for the Geographical Distribution of the Cuneiform Corpus.” Cuneiform Digital Library Journal 2021 (1). https://cdli.mpiwg-berlin.mpg.de/articles/cdlj/2021-1.
+
 
 ## Resources
 
