@@ -43,4 +43,5 @@ This session introduces and discusses some of the main sources of free and open 
 
 ## Exercise
 
-tba
+1. Look at text from at least two repositories/databases. Compare the amount of "noise".
+1. Compare metadata from different repositories. How does this help/hinder us in finding texts? What paradata can we find? Why is that useful?
