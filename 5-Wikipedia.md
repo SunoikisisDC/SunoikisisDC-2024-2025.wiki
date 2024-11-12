@@ -4,7 +4,7 @@
 
 **Date**: Thursday February 13, 2025. 16:00-17:30 GMT.
 
-**Convenors**: Gabriel Bodard (University of London), Kate Cook (King's College London), Richard Nevell (Wikimedia Foundation UK), Katharine Shields (King's College London)
+**Convenors**: Gabriel Bodard (University of London), Kate Cook (King's College London), Richard Nevell (Wikimedia UK), Katharine Shields (King's College London)
 
 **Youtube link**: tba
 
