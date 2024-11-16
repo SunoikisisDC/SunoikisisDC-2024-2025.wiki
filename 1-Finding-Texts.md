@@ -6,7 +6,7 @@
 
 **Convenors**: Monica Berti (University of Leipzig), Gabriel Bodard (University of London), Katharine Shields (King's College London)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/mbrGPcciIU0
 
 **Slides**: tba
 
