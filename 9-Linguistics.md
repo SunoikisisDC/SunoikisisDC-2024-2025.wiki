@@ -6,7 +6,7 @@
 
 **Convenors**: Marja Vierros (University of Helsinki), Polina Yordanova (University of Helsinki)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/A4Pc2cm3bjA
 
 **Slides**: tba
 
