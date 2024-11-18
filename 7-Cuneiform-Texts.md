@@ -6,7 +6,7 @@
 
 **Convenors**: Seraina Nett (Copenhagen University), Émilie Pagé-Perron (University of York), Rune Rattenborg (), Katharine Shields (King's College London)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/QnQBRC_mzEQ
 
 **Slides**: tba
 
