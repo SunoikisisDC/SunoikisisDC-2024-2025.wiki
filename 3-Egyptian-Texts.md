@@ -6,7 +6,7 @@
 
 **Convenors**: Eliese-Sophia Lincke (Freie Universität Berlin), Franziska Naether (Leipzig)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/zelmcZmoa7E
 
 **Slides**: tba
 
