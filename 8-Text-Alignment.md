@@ -6,7 +6,7 @@
 
 **Convenors**: Megan Bushnell (Oxford Text Archive), Chiara Palladino (Furman University), Farnoosh Shamsian (University of Leipzig)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/qpT-TgyqSVw
 
 **Slides**: tba
 
