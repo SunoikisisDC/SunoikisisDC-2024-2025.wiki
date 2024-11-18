@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard (University of London), Kate Cook (King's College London), Richard Nevell (Wikimedia UK), Katharine Shields (King's College London)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/m_Hs5uwYCsk
 
 **Slides**: tba
 
