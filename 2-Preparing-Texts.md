@@ -6,7 +6,7 @@
 
 **Convenors**: Jonathan Blaney (Cambridge University), Gabriel Bodard (University of London), Katharine Shields (King's College London)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/Or-SaNznWz0
 
 **Slides**: tba
 
