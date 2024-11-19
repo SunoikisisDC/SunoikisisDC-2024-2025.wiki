@@ -25,6 +25,7 @@ This sessions introduces theory and practice of various digital methods for the 
 * Geoffrey Rockwell & Stéfan Sinclair. 2016. _Hermeneutica. Computer-Assisted Interpretation in the Humanities_. Cambridge, Massachusetts, MIT Press. Companion website: http://hermeneuti.ca/.
 * Rodda, Mar A., and Barbara McGillivray. 2024. “Computational Valency Lexica and Homeric Formularity.” Journal of Greek Linguistics 24(2). Pre-print: https://arxiv.org/abs/2208.10795.
 * Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
+* Martin Wynne (ed.). c. 2005. _Developing Linguistic Corpora: a Guide to Good Practice_, AHDS Guides to Good Practice (Oxford: Oxbow Books). Available: https://icar.cnrs.fr/ecole_thematique/contaci/documents/Baude/wynne.pdf.
 
 ## Resources
 
