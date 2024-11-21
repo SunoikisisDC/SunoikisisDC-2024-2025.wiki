@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard (University of London), Marta Fogagnolo (University of Bologna)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/5GZq1Od7_3U
 
 **Slides**: tba
 
