@@ -22,6 +22,7 @@ This session introduces the community-edited Wikimedia ecosystem, especially Wik
 ## Further readings
 
 * Allfrey, F., Moore, L. & Nevell, R. 2024. "Forging the medieval on Wikipedia." _Postmedieval_ 15, 549–580. DOI: https://doi.org/10.1057/s41280-024-00321-6
+* Bianchini, C., S. Bargioni & C.C. Pellizzari Di San Girolamo. 2021. 'Beyond VIAF: Wikidata as a Complementary Tool for Authority Control in Libraries'. _Information Technology and Libraries_. 40(2) Available: https://doi.org/10.6017/ital.v40i2.12959
 * Blumenkron, A., Goodall, A. & Panesar, L. 2022. "Decolonising Wikipedia: opportunities for digital knowledge activism." _Spark: UAL Creative Teaching and Learning Journal_ 5.1, 95-100. Available: https://sparkjournal.arts.ac.uk/index.php/spark/article/view/159
 * Dunn, S. & Hedges, M. 2013. "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
 * Jones, Lori & Nevell, Richard. 2016. "Plagued by doubt and viral misinformation: the need for evidence-based use of historical disease images", _Lancet Infectious Diseases_ 16 (10) https://doi.org/10.1016/S1473-3099(16)30119-0, open access at https://ore.exeter.ac.uk/repository/handle/10871/27873 (A case study of how information can spread online, and the role of crowd-sourcing in verifying and correcting information)
