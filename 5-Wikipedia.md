@@ -29,6 +29,7 @@ This session introduces the community-edited Wikimedia ecosystem, especially Wik
 * Mahony, S., 2011. “Research communities and open collaboration: the example of the Digital Classicist wiki.” _Digital Medievalist_ 6. Available: http://doi.org/10.16995/dm.26
 * Moore, Lucy & Nevell, Richard. 2021. "Race, gender, and Wikipedia: how the global encyclopaedia deals with inequality" _Bulletin of the History of Archaeology_ 31 (1) http://doi.org/10.5334/bha-660 (A short piece in a special edition about inequality and race in the histories of archaeology)
 * Martin Poulter & Waqas Ahmed. 2021. "Representation of Non-Western Cultural Knowledge on Wikipedia: The Case of the Visual Arts" (preprint). Available: https://www.preprints.org/manuscript/202104.0770/v1
+* Nevel, R., & Moore, L. 2024. "Wikipedia and Archaeology". In _The Routledge Handbook of Archaeology and the Media in the 21st Century_ (pp. 195-213). Routledge.
 
 ## Resources
 
