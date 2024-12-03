@@ -16,7 +16,7 @@ This session discusses linguistic approaches to studying the language and text o
 
 ## Required readings
 
-* …
+* Mambrini, F. 2016. "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
 * …
 
 ## Further readings
@@ -26,7 +26,6 @@ This session discusses linguistic approaches to studying the language and text o
 * Chronopoulos, Stelios, Felix K. Maier, and Anna Novokhatko, eds. 2022. _Digital Text Analysis of Greek and Latin sources; Methods, Tools, Perspectives_. Classics@ 21. Available: https://classics-at.chs.harvard.edu/volume/classics20-digital-text-analysis-of-greek-and-latin-sources/
 * Dell'Oro, Francesca, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
 * Keersmaekers, Alek. 2021. “The GLAUx corpus: methodological issues in designing a long-term, diverse, multi-layered corpus of Ancient Greek.” _Proceedings of the 2nd International Workshop on Computational Approaches to Historical Language Change 2021_, 39–50. Association for Computational Linguistics. Available: https://aclanthology.org/2021.lchange-1.6
-* Mambrini, F. 2016. "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
 * Mambrini, F., & Passarotti, M. 2016. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek: A Treebank-Based Study." _Journal of Greek Linguistics_, 16(1), 87-116. https://doi.org/10.1163/15699846-01601003
 * Passarotti, Marco. 2019. "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
 * Polis, S. & S. Rosmorduc. 2013. 'Building a Construction-Based Treebank of Late Egyptian: The Syntactic Layer in Ramses'. In Polis, S. & J. Winand (eds.), _Texts, languages & information technology in egyptology: selected papers from the meeting of the Computer Working Group of the International Association of Egyptologists (Informatique & Égyptolgie), Liège, 6-8 July 2010._ Liège: Presses Universitaires de Liège. 45–59. Available: https://orbi.uliege.be/bitstream/2268/110297/1/AegLeod9_03_Ramses2.pdf
