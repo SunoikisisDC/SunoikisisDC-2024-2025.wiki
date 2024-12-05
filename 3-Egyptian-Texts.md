@@ -24,6 +24,7 @@ This session introduces basic digital tools and instruments used to decipher and
 * M. Amin, A. Barmpoutis. M. Berti, E. Bozia, J. Hensel & F. Naether. 2022. "The Digital Rosetta Stone Project." In R. Lucarelli, J. Roberson & S. Vinson (eds.), _Ancient Egypt, New Technology. The Present and Future of Computer Visualization, Virtual Reality and Other Digital Humanities in Egyptology_. Harvard Egyptological Studies 17. Leiden / Boston: Brill. DOI: https://doi.org/10.1163/9789004501294_004.
 * M. Berti & F. Naether (eds.). 2016. Altertumswissenschaften in a Digital Age – Egyptology, Papyrology and Beyond. Proceedings of a Conference and Workshop in Leipzig, November 4-6, 2015. Available: http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500.
 * S. Polis & V. Razanajao. 2016. "Ancient Egyptian Texts in Context: Towards a conceptual data model (the THOT data model – TDM)." _Bulletin of the Institute of Classical Studies_ 59: 24-41. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12036.x
+* W. Wendrich. 2023. "Chapter 1 Ethics of Digital Representation in Egyptology". _In Ancient Egypt, New Technology._ Leiden, The Netherlands: Brill. DOI: https://doi.org/10.1163/9789004501294_002.
 
 ## Resources
 
