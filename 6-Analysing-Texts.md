@@ -4,7 +4,7 @@
 
 **Date**: Thursday February 27, 2025. 16:00-17:30 GMT.
 
-**Convenors**: Kaspar Beelen (University of London), Gabriel Bodard (University of London), Megan Bushnell (Oxford Text Archive)
+**Convenors**: Kaspar Beelen (University of London), Gabriel Bodard (University of London), Megan Bushnell ([Oxford Text Archive](https://llds.ling-phil.ox.ac.uk/llds/xmlui/))
 
 **Youtube link**: https://youtu.be/xNihExxxOy0
 
