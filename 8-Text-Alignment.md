@@ -4,7 +4,7 @@
 
 **Date**: Thursday March 13, 2025. 16:00-17:30 GMT.
 
-**Convenors**: Megan Bushnell (Oxford Text Archive), Chiara Palladino (Furman University), Farnoosh Shamsian (University of Leipzig)
+**Convenors**: Megan Bushnell ([Oxford Text Archive](https://llds.ling-phil.ox.ac.uk/llds/xmlui/)), Chiara Palladino (Furman University), Farnoosh Shamsian (University of Leipzig)
 
 **Youtube link**: https://youtu.be/qpT-TgyqSVw
 
