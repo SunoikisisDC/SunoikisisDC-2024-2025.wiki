@@ -36,6 +36,8 @@ This session introduces semantic text encoding through TEI (Text Encoding Initia
 
 * [Digital Greek and Latin Epigraphy](https://teach.dariah.eu/course/view.php?id=80&section=1) (from ENCODE, via Dariah Teach)
 * [All EpiDoc tutorials and workshops](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
+* [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EpiDoc Markup list](https://jiscmail.ac.uk/epidoc-markup)
 
 ## Exercise
 
