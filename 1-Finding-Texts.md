@@ -17,7 +17,7 @@ This session introduces and discusses some of the main sources of free and open 
 ## Required readings
 
 * Alison Babeu. 2019. "The Perseus Catalog: of FRBR, Finding Aids, Linked Data, and Open Greek and Latin". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter Saur. Pp. 53-72. DOI: https://doi.org/10.1515/9783110599572-005
-* …
+* Bruce Robertson. 2019. "Optical Character Recognition for Classical Philology." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 117–136. DOI: https://doi.org/10.1515/9783110599572-008
 
 ## Further readings
 
@@ -27,7 +27,6 @@ This session introduces and discusses some of the main sources of free and open 
 * Andrew Hardie. 2014. "Modest XML for Corpora: Not a standard, but a suggestion." _ICAME Journal_ 38. DOI: https://doi.org/10.2478/icame-2014-0004
 * Samuel J. Huskey. 2019. "The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts." In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 19–33. DOI: https://doi.org/10.1515/9783110599572-003
 * Leonard Muellner. 2019. "The Free First Thousand Years of Greek". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 7-18. DOI https://doi.org/10.1515/9783110599572-002
-* Bruce Robertson. 2019. "Optical Character Recognition for Classical Philology." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 117–136. DOI: https://doi.org/10.1515/9783110599572-008
 
 ## Resources
 
