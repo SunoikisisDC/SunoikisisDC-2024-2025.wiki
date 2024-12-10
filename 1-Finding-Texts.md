@@ -48,8 +48,11 @@ This session introduces and discusses some of the main sources of free and open 
 1. Choose a classical text you are interested in (in the original or translation, as you prefer), and try to find copies of it on at least two or three of the repositories discussed in this session or in the list of resources above (Perseus, Wikisource, Gutenberg, etc.).
 1. What versions of the text are available on each site? How much information do they give you about publication, date, translation, digitisation, copyright, etc.?
 1. How much "noise" do you find in each text? Look for line numbers, citations, footnotes or inline references, headers and any other intervening text or data that you would not want included in any digital analysis of the text. Can you figure out what they all mean, how they got in there, why they might have deliberately or otherwise been left in this version?
-1. Bring your findings and any other questions that arise for discussion with your class or colleagues next week.
 
 ### Part 2
 
-1. Compare metadata from different repositories. How does this help/hinder us in finding texts? What paradata can we find? Why is that useful?
+1. Select another author and text, and find its catalogue entry in the main databases (you will find it in more places if you pick a Latin text). E.g. Compare the records for Cicero’s _De Natura Deorum_ in [DLL](https://catalog.digitallatin.org/dll-work/w3174), [Perseus](https://catalog.perseus.org/catalog/urn:cts:latinLit:phi0474.phi050.perseus-lat1) and [Wikidata](https://www.wikidata.org/wiki/Q370414).
+1. Once you have the work identifier (e.g. **phi0474.phi050**) you can also find the MODS file in the [Perseus Catalogue Github repo](https://github.com/PerseusDL/catalog_data).
+1. What metadata does each record hold about the (i) author, (ii) work, (iii) edition? What can you find out about the internal structure of the work? Can you find any metadata or paradata about the digital surrogate itself?
+
+Bring your findings and any other questions that arise for discussion with your class or colleagues next week.
