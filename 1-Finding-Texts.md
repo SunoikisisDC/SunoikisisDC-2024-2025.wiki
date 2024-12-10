@@ -54,5 +54,6 @@ This session introduces and discusses some of the main sources of free and open 
 1. Select another author and text, and find its catalogue entry in the main databases (you will find it in more places if you pick a Latin text). E.g. Compare the records for Cicero’s _De Natura Deorum_ in [DLL](https://catalog.digitallatin.org/dll-work/w3174), [Perseus](https://catalog.perseus.org/catalog/urn:cts:latinLit:phi0474.phi050.perseus-lat1) and [Wikidata](https://www.wikidata.org/wiki/Q370414).
 1. Once you have the work identifier (e.g. **phi0474.phi050**) you can also find the MODS file in the [Perseus Catalogue Github repo](https://github.com/PerseusDL/catalog_data).
 1. What metadata does each record hold about the (i) author, (ii) work, (iii) edition? What can you find out about the internal structure of the work? Can you find any metadata or paradata about the digital surrogate itself?
+1. How does any of this help you find texts in this database and/or elsewhere on the web? Could any of this be useful in a processing/analysis context? How "machine readable" is this content?
 
 Bring your findings and any other questions that arise for discussion with your class or colleagues next week.
