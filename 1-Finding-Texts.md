@@ -44,5 +44,13 @@ This session introduces and discusses some of the main sources of free and open 
 
 ## Exercise
 
-1. Look at text from at least two repositories/databases. Compare the amount of "noise".
+### Part 1
+
+1. Choose a classical text you are interested in (in the original or translation, as you prefer), and try to find copies of it on at least two or three of the repositories discussed in this session or in the list of resources above (Perseus, Wikisource, Gutenberg, etc.).
+1. What versions of the text are available on each site? How much information do they give you about publication, date, translation, digitisation, copyright, etc.?
+1. How much "noise" do you find in each text? Look for line numbers, citations, footnotes or inline references, headers and any other intervening text or data that you would not want included in any digital analysis of the text. Can you figure out what they all mean, how they got in there, why they might have deliberately or otherwise been left in this version?
+1. Bring your findings and any other questions that arise for discussion with your class or colleagues next week.
+
+### Part 2
+
 1. Compare metadata from different repositories. How does this help/hinder us in finding texts? What paradata can we find? Why is that useful?
