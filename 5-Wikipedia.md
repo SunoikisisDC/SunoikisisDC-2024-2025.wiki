@@ -36,9 +36,13 @@ In preparation for this session, please [create an account on Wikipedia](https:/
 ## Resources
 
 * [Wikipedia Help](https://en.wikipedia.org/wiki/Help:Contents)
+* [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
 * [MediaWiki formatting help](https://www.mediawiki.org/wiki/Help:Formatting)
 * [Digital Classicist Wiki](https://wiki.digitalclassicist.org/)
 * [Editing the Digital Classicist Wiki](https://wiki.digitalclassicist.org/Wiki_editing)
+* [Wikidata Help](https://www.wikidata.org/wiki/Help:Contents)
+* [Women's Classical Committee Wikipedia Project](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee)
+* [Tools and editing guides from the WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
 
 ## Exercise
 
