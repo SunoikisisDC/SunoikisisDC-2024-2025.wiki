@@ -16,7 +16,8 @@ This session introduces basic digital tools and instruments used to decipher and
 
 ## Required readings
 
-* …
+* S. Rosmorduc. 2015. "Computational Linguistics in Egyptology." In J. Stauder-Porchet, A. Stauder & W. Wendrich (eds.), UCLA Encyclopedia of Egyptology, Los Angeles. Avaiable: http://digital2.library.ucla.edu/viewItem.do?ark=21198/zz002jh4wt
+* S. Schweitzer. 2013. "Dating Egyptian literary texts: Lexical approaches." In G. Moers, A. Giewekemeyer & K. Widmaier (eds.), Dating Egyptian literary texts: Proceedings of the Conference Göttingen 9.-12.6.2010, Lingua Aegyptia Studia Monographica 11, pp. 177-190. Hamburg: Widmaier Verlag.
 
 ## Further readings
 
@@ -44,7 +45,15 @@ This session introduces basic digital tools and instruments used to decipher and
 
 1. TLA Exercise:
 
-tba
+* Go to the latest version of the [Thesaurus Linguae Aegyptiae (TLA)](https://thesaurus-linguae-aegyptiae.de/home?lang=en), the electronic corpus of Egyptian texts.
+
+* Familiarize yourself with the text corpus by searching for a literary text: the Late Egyptian wisdom text "The Teaching of Amenemope" from the period of the New Kingdom ('cheat sheet': relevant German terms are "Weisheitslehre", "Neuägyptisch", "Die Lehre des Amenemope")
+
+* Look at the attestations. How many copies of the text do exist, which parts of the wisdom text do they preserve, and how are they dated?
+
+* Load the papyrus with the sentences of the beginning of the text. Check out the different view of hieroglyphs, transliteration, (German) translation etc., and switch on/off the different options of the "annotation/block view", including the linguistic glossing.
+
+* Check out the word "sbꜣ.yt". What does it mean? When and where is it attested? What else does the TLA offer to find out about this word?
 
 2. Rosetta Stone exercise:
 
