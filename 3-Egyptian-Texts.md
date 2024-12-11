@@ -16,8 +16,7 @@ This session introduces basic digital tools and instruments used to decipher and
 
 ## Required readings
 
-* Silke Grallert, Tonio Sebastian Richter, Daniel A. Werning, "TLA – Introduction" <https://thesaurus-linguae-aegyptiae.de/info/introduction>, in: Thesaurus Linguae Aegyptiae, Corpus issue 19, Web app version 2.2.0, 11/5/2024, ed. by Tonio Sebastian Richter & Daniel A. Werning on behalf of the Berlin-Brandenburgische Akademie der Wissenschaften and Hans-Werner Fischer-Elfert & Peter Dils on behalf of the Sächsische Akademie der Wissenschaften zu Leipzig
-* Daniel A. Werning, "TLA Development" <https://thesaurus-linguae-aegyptiae.de/info/tla-development>, in: Thesaurus Linguae Aegyptiae, Corpus issue 19, Web app version 2.2.0, 11/5/2024, ed. by Tonio Sebastian Richter & Daniel A. Werning on behalf of the Berlin-Brandenburgische Akademie der Wissenschaften and Hans-Werner Fischer-Elfert & Peter Dils on behalf of the Sächsische Akademie der Wissenschaften zu Leipzig
+* …
 
 ## Further readings
 
@@ -26,6 +25,9 @@ This session introduces basic digital tools and instruments used to decipher and
 * R. Lucarelli. 2023. "From Virtual Reality to virtual restitution: How 3D-Egyptology can contribute to decolonizing the field and the question of digital copies vs the original." In: Palladino C. & Bodard G (eds.), _Can’t Touch This_. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.i.
 * S. Polis & V. Razanajao. 2016. "Ancient Egyptian Texts in Context: Towards a conceptual data model (the THOT data model – TDM)." _Bulletin of the Institute of Classical Studies_ 59: 24-41. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12036.x
 * W. Wendrich. 2023. "Chapter 1 Ethics of Digital Representation in Egyptology". _In Ancient Egypt, New Technology._ Leiden, The Netherlands: Brill. DOI: https://doi.org/10.1163/9789004501294_002.
+* On the TLA, see also:
+  * Silke Grallert, Tonio Sebastian Richter, Daniel A. Werning, "TLA – Introduction" <https://thesaurus-linguae-aegyptiae.de/info/introduction>
+  * Daniel A. Werning, "TLA Development" <https://thesaurus-linguae-aegyptiae.de/info/tla-development>
 
 ## Resources
 
@@ -34,12 +36,16 @@ This session introduces basic digital tools and instruments used to decipher and
 * [Arethusa](https://www.perseids.org/tools/arethusa/app/)
 * [THOT data model](http://bartoc.org/en/node/18674)
 * [Digital Rosetta Stone Project](https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/)
-* [Persons and Names of the Middle Kingdom and early New Kingdom project, see also the 'tools' section](https://pnm.uni-mainz.de/5/info/Useful+resources+and+related+tools)
+* [Persons and Names of the Middle Kingdom and early New Kingdom project, see especially the 'tools' section](https://pnm.uni-mainz.de/5/info/Useful+resources+and+related+tools)
 
 ## Exercise
+
+1. TLA Exercise:
+
+tba
+
+2. Rosetta Stone exercise:
 
 Go to [Ugarit](http://ugarit.ialigner.com/) and create a bilingual alignment of a parallel corpus of your choice, such as a Ptolemaic priestly decree text (or feel free to use this suggestion: [Bible parallel corpus in different languages](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/Translation%20Alignment/data/txt)). Choose two languages that you are familiar with and focus on the differences across translation: what words align perfectly? What words align imperfectly, or not at all? What words are missing across the two texts? What is the overall percentage of matches?
 
 After you have completed the bilingual alignment, choose a parallel text in a third language that you do not know and perform a trilingual alignment. See how much of the third language you can align, by using the two other languages as an aid for better understanding.
-
-[[If you have any difficulty with this exercise, you can use this forum thread to ask for help.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/16)]
