@@ -48,6 +48,11 @@ tba
 
 2. Rosetta Stone exercise:
 
-Go to [Ugarit](http://ugarit.ialigner.com/) and create a bilingual alignment of a parallel corpus of your choice, such as a Ptolemaic priestly decree text (or feel free to use this suggestion: [Bible parallel corpus in different languages](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/Translation%20Alignment/data/txt)). Choose two languages that you are familiar with and focus on the differences across translation: what words align perfectly? What words align imperfectly, or not at all? What words are missing across the two texts? What is the overall percentage of matches?
+* Go to the [visual alignment](https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/visual-alignment/) on the Digital Rosetta Stone. 
 
-After you have completed the bilingual alignment, choose a parallel text in a third language that you do not know and perform a trilingual alignment. See how much of the third language you can align, by using the two other languages as an aid for better understanding.
+* Hover over a line on the photograph. A transliteration of the line will appear, and matching passages in the other versions of the text will also be displayed. Click on a line to go to the aligned translation.
+
+* Do this for several different lines. What words align perfectly? What words align imperfectly, or not at all? What words are missing across the texts? What is the overall percentage of matches? Are there any differences you can see between the various version of the text?
+
+
+
