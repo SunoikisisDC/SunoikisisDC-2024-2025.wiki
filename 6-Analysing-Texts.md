@@ -31,7 +31,7 @@ This sessions introduces theory and practice of various digital methods for the 
 
 * [Voyant Tools: Getting started](https://voyant-tools.org/docs/#!/guide/start)
 * [Diorisis Ancient Greek Corpus](https://figshare.com/articles/dataset/The_Diorisis_Ancient_Greek_Corpus/6187256)
-* …
+* [Oxford Text Archive](https://llds.ling-phil.ox.ac.uk/llds/xmlui/)
 
 ## Exercise
 
