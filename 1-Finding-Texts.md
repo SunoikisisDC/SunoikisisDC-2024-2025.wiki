@@ -27,6 +27,7 @@ This session introduces and discusses some of the main sources of free and open 
 * Andrew Hardie. 2014. "Modest XML for Corpora: Not a standard, but a suggestion." _ICAME Journal_ 38. DOI: https://doi.org/10.2478/icame-2014-0004
 * Samuel J. Huskey. 2019. "The Digital Latin Library: Cataloging and Publishing Critical Editions of Latin Texts." In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 19–33. DOI: https://doi.org/10.1515/9783110599572-003
 * Leonard Muellner. 2019. "The Free First Thousand Years of Greek". In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution._ De Gruyter Saur. Pp. 7-18. DOI https://doi.org/10.1515/9783110599572-002
+* James K. Tauber. 2019. "Character Encoding of Classical Languages". In M. Berti (ed.), _Digital Classical Philology._ De Gruyter Saur. Pp. 137-158. DOI: https://doi.org/10.1515/9783110599572-009
 
 ## Resources
 
