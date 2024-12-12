@@ -61,7 +61,7 @@ This session introduces basic digital tools and instruments used to decipher and
 
 * Hover over a line on the photograph. A transliteration of the line will appear, and matching passages in the other versions of the text will also be displayed. Click on a line to go to the aligned translation.
 
-* Do this for several different lines. What words align perfectly? What words align imperfectly, or not at all? What words are missing across the texts? What is the overall percentage of matches? Are there any differences you can see between the various version of the text?
+* Do this for several different lines. What words align perfectly? What words align imperfectly, or not at all? What words are missing across the texts? What is the overall percentage of matches? Are there any differences you can see between the various versions of the text?
 
 
 
