@@ -21,6 +21,7 @@ This sessions introduces theory and practice of various digital methods for the 
 
 ## Further readings
 
+* Victoria Beatrix Fendel & Matthew T.Ireland. 2023. "Discourse cohesion in Xenophon’s On Horsemanship through Sketch Engine." _Digital Humanities Quarterly_ 17.3. Available: https://digitalhumanities.org/dhq/vol/17/3/000683/000683.html
 * Anjalie Field. 2016. "An Automated Approach to Syntax-based Analysis of Classical Latin." _Digital Classics Online_ 2,3. Available: https://doi.org/10.11588/dco.2016.0.32315
 * Hawkins, Laura F. 2018. “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1. Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
 * Geoffrey Rockwell & Stéfan Sinclair. 2016. _Hermeneutica. Computer-Assisted Interpretation in the Humanities_. Cambridge, Massachusetts, MIT Press. Companion website: http://hermeneuti.ca/.
