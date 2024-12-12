@@ -21,6 +21,7 @@ This sessions introduces theory and practice of various digital methods for the 
 
 ## Further readings
 
+* Peter Broadwell, Jack W. Chen & David Shepard. 2019. "Reading the Quan Tang shi: Literary History, Topic Modeling, Divergence Measures." _Digital Humanities Quarterly_ 13.4. Available: https://digitalhumanities.org/dhq/vol/13/4/000434/000434.html
 * Victoria Beatrix Fendel & Matthew T. Ireland. 2023. "Discourse cohesion in Xenophon’s On Horsemanship through Sketch Engine." _Digital Humanities Quarterly_ 17.3. Available: https://digitalhumanities.org/dhq/vol/17/3/000683/000683.html
 * Anjalie Field. 2016. "An Automated Approach to Syntax-based Analysis of Classical Latin." _Digital Classics Online_ 2,3. Available: https://doi.org/10.11588/dco.2016.0.32315
 * Robert Gorman. 2022. "Universal Dependencies and Author Attribution of Short Texts with Syntax Alone." _Digital Humanities Quarterly_ 16.2. Available: https://digitalhumanities.org/dhq/vol/16/2/000606/000606.html
