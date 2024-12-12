@@ -27,9 +27,10 @@ This sessions introduces theory and practice of various digital methods for the 
 * Robert Gorman. 2022. "Universal Dependencies and Author Attribution of Short Texts with Syntax Alone." _Digital Humanities Quarterly_ 16.2. Available: https://digitalhumanities.org/dhq/vol/16/2/000606/000606.html
 * Barbara McGillivray, Thierry Poibeau & Pablo Ruiz Fabo. 2020. "Digital Humanities and Natural Language Processing: “Je t’aime... Moi non plus”." _Digital Humanities Quarterly_ 14.2. Available: https://digitalhumanities.org/dhq/vol/14/2/000454/000454.html
 * Geoffrey Rockwell & Stéfan Sinclair. 2016. _Hermeneutica. Computer-Assisted Interpretation in the Humanities_. Cambridge, Massachusetts, MIT Press. Companion website: http://hermeneuti.ca/.
-* Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
-* Martin Wynne (ed.). c. 2005. _Developing Linguistic Corpora: a Guide to Good Practice_, AHDS Guides to Good Practice (Oxford: Oxbow Books). Available: https://icar.cnrs.fr/ecole_thematique/contaci/documents/Baude/wynne.pdf.
+* Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.
 * Michaela Mahlberg & Catherine Smith. 2012. "Dickens, the suspended quotation and the corpus", _Language and Literature: International Journal of Stylistics_, 21.1, 51-65. Available: https://journals.sagepub.com/doi/pdf/10.1177/0963947011432058.
+* Marton Ribary & Barbara McGillivray. 2020. "A Corpus Approach to Roman Law Based on Justinian's Digest", _Informatics_, 7.4.
+* Martin Wynne (ed.). c. 2005. _Developing Linguistic Corpora: a Guide to Good Practice_, AHDS Guides to Good Practice (Oxford: Oxbow Books). Available: https://icar.cnrs.fr/ecole_thematique/contaci/documents/Baude/wynne.pdf.
 * Vaclav Brezina. 2018. _Statistics in Corpus Linguistics: A Practical Guide_ (Cambridge: CUP).
 
 ## Resources
