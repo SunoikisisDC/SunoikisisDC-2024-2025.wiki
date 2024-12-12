@@ -25,6 +25,7 @@ This sessions introduces theory and practice of various digital methods for the 
 * Anjalie Field. 2016. "An Automated Approach to Syntax-based Analysis of Classical Latin." _Digital Classics Online_ 2,3. Available: https://doi.org/10.11588/dco.2016.0.32315
 * Robert Gorman. 2022. "Universal Dependencies and Author Attribution of Short Texts with Syntax Alone." _Digital Humanities Quarterly_ 16.2. Available: https://digitalhumanities.org/dhq/vol/16/2/000606/000606.html
 * Hawkins, Laura F. 2018. “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1. Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
+* Barbara McGillivray, Thierry Poibeau & Pablo Ruiz Fabo. 2020. "Digital Humanities and Natural Language Processing: “Je t’aime... Moi non plus”." _Digital Humanities Quarterly_ 14.2. Available: https://digitalhumanities.org/dhq/vol/14/2/000454/000454.html
 * Geoffrey Rockwell & Stéfan Sinclair. 2016. _Hermeneutica. Computer-Assisted Interpretation in the Humanities_. Cambridge, Massachusetts, MIT Press. Companion website: http://hermeneuti.ca/.
 * Rodda, Mar A., and Barbara McGillivray. 2024. “Computational Valency Lexica and Homeric Formularity.” Journal of Greek Linguistics 24(2). Pre-print: https://arxiv.org/abs/2208.10795.
 * Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.x
