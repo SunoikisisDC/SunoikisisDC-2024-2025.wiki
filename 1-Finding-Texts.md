@@ -36,6 +36,7 @@ This session introduces and discusses some of the main sources of free and open 
 * [Digital Latin Library](https://digitallatin.org/)
 * [Diorisis Ancient Greek Corpus](http://hdl.handle.net/11372/LRT-4769)
 * [LACE](http://heml.mta.ca/lace/index.html) (OCRed Greek texts)
+* [Loebolus](https://ryanfb.xyz/loebolus/) (public domain Loebs)
 * [Vicifons](https://la.wikisource.org/wiki/Pagina_prima) (Latin Wikisource); [Βικιθήκη](https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1_%CE%A3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%B1) (Ancient Greek texts in Wikisource)
 * [Gutenberg (Latin)](https://www.gutenberg.org/browse/languages/la) and [Gutenberg (Ancient Greek)](https://www.gutenberg.org/browse/languages/grc)
 * [Oxford Text Archive (Latin)](https://ota.bodleian.ox.ac.uk/repository/xmlui/discover?filtertype=language&filter_relational_operator=equals&filter=Latin) and [OTA (Ancient Greek)](https://ota.bodleian.ox.ac.uk/repository/xmlui/discover?filtertype=language&filter_relational_operator=equals&filter=Ancient+Greek+%28to+1453%29) (in ASCII transcription)
