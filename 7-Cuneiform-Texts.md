@@ -16,17 +16,15 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
   
 ## Required readings
 
-* …
-* …
+* Homburg, Timo, Tim Brandes, Eva-Maria Huber, and Michael A. Hedderich. 2023. “From an Analog to a Digital Workflow: An Introductory Approach to Digital Editions in Assyriology.” Cuneiform Digital Library Bulletin 2023 (4). [https://cdli.mpiwg-berlin.mpg.de/articles/cdlb/2023-4](https://cdli.mpiwg-berlin.mpg.de/articles/cdlb/2023-4).
+* Rattenborg, Rune, Gustav Ryberg Smidt, Carolin Johansson, Nils Melin-Kronsell, and Seraina Nett. 2023. "The Archaeological Distribution of the Cuneiform Corpus". Altorientalische Forschungen 50 (2): 178–205. https://doi.org/10.1515/aofo-2023-0014.
 
 ## Further readings
 
 * Finkel, Irving L., and Jonathan Taylor. 2015. _Cuneiform_. London: The British Museum.
-* Homburg, Timo, Tim Brandes, Eva-Maria Huber, and Michael A. Hedderich. 2023. “From an Analog to a Digital Workflow: An Introductory Approach to Digital Editions in Assyriology.” Cuneiform Digital Library Bulletin 2023 (4). [https://cdli.mpiwg-berlin.mpg.de/articles/cdlb/2023-4](https://cdli.mpiwg-berlin.mpg.de/articles/cdlb/2023-4).
 * Huehnergard, John, and Christopher Woods. 2008. "Akkadian and Eblaite". In _The Ancient Languages of Mesopotamia, Egypt, and Aksum_, edited by Roger D. Woodard, 83–152. Cambridge: Cambridge University Press.
 * Michalowski, Piotr. 2008. "Sumerian". In _The Ancient Languages of Mesopotamia, Egypt, and Aksum_, edited by Roger D. Woodard, 6–46. Cambridge: Cambridge University Press.
 * Rattenborg, Rune, Carolin Johannsson, Gustav Ryberg Smidt, Jakob Andersson, and Seraina Nett. 2021. “An Open Access Index for the Geographical Distribution of the Cuneiform Corpus.” Cuneiform Digital Library Journal 2021 (1). https://cdli.mpiwg-berlin.mpg.de/articles/cdlj/2021-1.
-* Rattenborg, Rune, Gustav Ryberg Smidt, Carolin Johansson, Nils Melin-Kronsell, and Seraina Nett. 2023. "The Archaeological Distribution of the Cuneiform Corpus". Altorientalische Forschungen 50 (2): 178–205. https://doi.org/10.1515/aofo-2023-0014.
 * Schmitt, Rüdiger. 2008. "Old Persian". In _The Ancient Languages of Asia and the Americas_, edited by Roger D. Woodard, 76–100. Cambridge: Cambridge University Press.
 * Stolper, Matthew W. 2008. "Elamite". In _The Ancient Languages of Mesopotamia, Egypt, and Aksum_, edited by Roger D. Woodard, 47–82. Cambridge: Cambridge University Press.
 * Streck, Michael P. 2010. "Großes Fach Altorientalistik: Der Umfang Des Keilschriftlichen Textkorpus". Mitteilungen Der Deutschen Orient-Gesellschaft 142:35–58.
@@ -40,7 +38,6 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
 * Open Richly Annotated Cuneiform Corpus (ORACC). http://oracc.museum.upenn.edu/.
 * Rattenborg, Rune, Carolin Johansson, Seraina Nett, Gustav Ryberg Smidt, and Jakob Andersson. 2021. "Cuneiform Inscriptions Geographical Site Index (CIGS)". Zenodo. https://doi.org/10.5281/zenodo.4960710.
 * State Archives of Assyria Online (SAAo). http://oracc.museum.upenn.edu/saao/.
-
 
 ## Exercise
 
