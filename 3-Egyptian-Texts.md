@@ -17,6 +17,7 @@ This session introduces basic digital tools and instruments used to decipher and
 ## Required readings
 
 * S. Rosmorduc. 2015. "Computational Linguistics in Egyptology." In J. Stauder-Porchet, A. Stauder & W. Wendrich (eds.), UCLA Encyclopedia of Egyptology, Los Angeles. Available: https://escholarship.org/uc/item/0fk4n4gv
+* W. Wendrich. 2023. "Chapter 1 Ethics of Digital Representation in Egyptology". _In Ancient Egypt, New Technology._ Leiden, The Netherlands: Brill. DOI: https://doi.org/10.1163/9789004501294_002
 
 ## Further readings
 
@@ -27,7 +28,6 @@ This session introduces basic digital tools and instruments used to decipher and
 * R. Lucarelli. 2023. "From Virtual Reality to virtual restitution: How 3D-Egyptology can contribute to decolonizing the field and the question of digital copies vs the original." In: Palladino C. & Bodard G (eds.), _Can’t Touch This_. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.i.
 * S. Polis & V. Razanajao. 2016. "Ancient Egyptian Texts in Context: Towards a conceptual data model (the THOT data model – TDM)." _Bulletin of the Institute of Classical Studies_ 59: 24-41. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12036.x
 * S. Schweitzer. 2013. "Dating Egyptian literary texts: Lexical approaches." In G. Moers, A. Giewekemeyer & K. Widmaier (eds.), Dating Egyptian literary texts: Proceedings of the Conference Göttingen 9.-12.6.2010, Lingua Aegyptia Studia Monographica 11, pp. 177-190. Hamburg: Widmaier Verlag.
-* W. Wendrich. 2023. "Chapter 1 Ethics of Digital Representation in Egyptology". _In Ancient Egypt, New Technology._ Leiden, The Netherlands: Brill. DOI: https://doi.org/10.1163/9789004501294_002.
 * On the TLA, see also:
   * Silke Grallert, Tonio Sebastian Richter, Daniel A. Werning, "TLA – Introduction" <https://thesaurus-linguae-aegyptiae.de/info/introduction>
   * Daniel A. Werning, "TLA Development" <https://thesaurus-linguae-aegyptiae.de/info/tla-development>
