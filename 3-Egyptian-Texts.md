@@ -46,22 +46,14 @@ This session introduces basic digital tools and instruments used to decipher and
 1. TLA Exercise:
 
 * Go to the latest version of the [Thesaurus Linguae Aegyptiae (TLA)](https://thesaurus-linguae-aegyptiae.de/home?lang=en), the electronic corpus of Egyptian texts.
-
 * Familiarize yourself with the text corpus by searching for a literary text: the Late Egyptian wisdom text "The Teaching of Amenemope" from the period of the New Kingdom ('cheat sheet': relevant German terms are "Weisheitslehre", "Neuägyptisch", "Die Lehre des Amenemope")
-
 * Look at the attestations. How many copies of the text do exist, which parts of the wisdom text do they preserve, and how are they dated?
-
 * Load the papyrus with the sentences of the beginning of the text. Check out the different view of hieroglyphs, transliteration, (German) translation etc., and switch on/off the different options of the "annotation/block view", including the linguistic glossing.
-
 * Check out the word "sbꜣ.yt". What does it mean? When and where is it attested? What else does the TLA offer to find out about this word?
 
 2. Rosetta Stone exercise:
 
 * Go to the [visual alignment](https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/visual-alignment/) on the Digital Rosetta Stone. 
-
 * Hover over a line on the photograph. A transliteration of the line will appear, and matching passages in the other versions of the text will also be displayed. Click on a line to go to the aligned translation.
-
 * Do this for several different lines. What words align perfectly? What words align imperfectly, or not at all? What words are missing across the texts? What is the overall percentage of matches? Are there any differences you can see between the various versions of the text?
-
-
 
