@@ -36,6 +36,7 @@ This session discusses linguistic approaches to studying the language and text o
 * Lucia Vannini. 2022. "Online availability, impact and sustainability of digital papyrological resources." _Digital Classics Online_ 8. Available: https://doi.org/10.11588/dco.2022.8.87562
 * Vierros, M. 2018. Linguistic Annotation of the Digital Papyrological Corpus: Sematia. In Nicola Reggiani (Editor), Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri (pp. 105–118). Berlin, Boston: De Gruyter. Available: https://doi.org/10.1515/9783110547450-006
 * Marja Vierros & Polina Yordanova. 2022. “Querying Syntactic Constructions in Ancient Greek Parsed Corpora: A Case Study on the Genitive Absolute in Literature and Documentary Papyri.” _Classics@_ 20. Available: https://classics-at.chs.harvard.edu/querying-syntactic-constructions-in-ancient-greek-parsed-corpora-a-case-study-on-the-genitive-absolute-in-literature-and-documentary-papyri/
+* Yordanova, P. forthcoming 2025. "'Tolerable fluency and grace… and occasionally an interesting word order’: Quantifying language proficiency for the study of word order variation in documentary papyri". Submitted in Trends in Classics - Supplementary Volumes, De Gruyter. Author's copy available [here](https://drive.google.com/file/d/11X93KHmfX3Ge552wmg_WiCZNOThXuAqM/view?usp=sharing)
 
 ## Treebanking Guidelines:
 
