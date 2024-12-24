@@ -49,6 +49,7 @@ This session discusses linguistic approaches to studying the language and text o
 * [PapyGreek](https://papygreek.com/)
 * [Arethusa](https://www.perseids.org/tools/arethusa/app/#/) at Perseids
 * [Glaux](https://glaux.be/index.php)
+* [KTB-lite](https://gitlab.com/polinayordanova/ktb-lite)
 
 ## Exercise
 
