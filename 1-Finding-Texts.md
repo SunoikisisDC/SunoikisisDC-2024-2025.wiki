@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/mbrGPcciIU0
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-1-Finding-Texts.pdf) (PDF) (Right-click to download)
 
 ## Outline
 
