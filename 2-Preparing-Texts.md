@@ -39,7 +39,11 @@ For this exercise, you will need a text editor that handless Regular Expressions
 1. Use Regex to remove any non-text artefacts (line or chapter numbers, notes, annotations, etc.) from the text.
 1. At each step, make a careful note of what you have done, and think about what features you may inadvertently lose through this process. (E.g. numbers that are part of the text; bracketed passages that are not annotations.)
 
-**Optional exercise**
+**Optional exercise #1**
+
+* tba
+
+**Optional exercise #2**
 
 1. Download a linguistically annotated text, either from the Diorisis corpus, or from the [Perseus Ancient Greek and Latin Treebank](https://github.com/PerseusDL/treebank_data) (e.g. [Aesop 1–8](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/AGDT2/corpus/stableannotations/Aesop/Aesop_1-8/text_1st_annotator_1-8.xml) (direct link; right-click to download)).
 1. Using the advanced Regex methods you have learnt, (a) create a list of _only_ the lemmas in this text, and save as a new file; (b) create a list of only the original forms in this text, and save as a new file.
