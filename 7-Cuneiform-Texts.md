@@ -58,6 +58,19 @@ Download the catalogue data of a corpus of 1000 entries or less and open the fil
 
 ### Part 3: 
 
+1. Review your downloaded search results and evaluate the different types of information contained in the table
+2. Visualise the dataset by cross-referencing at least two types of entities
+3. Create a visualisation using either charts, graphs or maps
+
+### Part 4 (optional):
+
+If interested, you can explore more complex datasets
+
+* Produce visualisations from published static data sets:
+ * For a social network, see for example [A Social Network of the Prosopography of the Neo-Assyrian Empire](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.74)
+ * For a linguistic network, see for example [ANEE Lexical Networks v.2.0](https://www.helsinki.fi/en/researchgroups/ancient-near-eastern-empires/research-data/anee-lexical-networks-v20)
+ * Check out other datasets from the session [Resources](#resources)
+
 
 
 
