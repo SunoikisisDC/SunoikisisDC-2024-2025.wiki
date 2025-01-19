@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/QnQBRC_mzEQ
 
-**Slides**: tba
+**Slides**: [Slides - 7 - Cuneiform Texts](https://docs.google.com/presentation/d/1JP-4HSoFlBU_NkJ8NNJ-ro2HcDV6hk0dPHsgwFckzwU/) (only available from 1 March)
 
 ## Outline
 
