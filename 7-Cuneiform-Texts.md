@@ -40,5 +40,25 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
 * State Archives of Assyria Online (SAAo). http://oracc.museum.upenn.edu/saao/.
 
 ## Exercise
+Session exercises will introduce you to different workflows for searching and filtering data from the [Cuneiform Digital Library Initiative](https://cdli.ucla.edu/), downloading search results in various formats, and trying out basic visualisations of the acquired data. Advanced users may also be introduced to more complex datasets for linguistic and social network analysis.
 
-tba
+### Part 1: Search workflows
+
+1. Search for artifacts from the collections table
+2. Search for artifacts from the regions table
+3. Search for artifacts from the publications table
+4. Try out other search flows
+
+In each case, use search filters on the left-hand side of the search results interface to narrow down your search results to 1000 or less.
+Update the number of results per page to 1000 to view all search results.
+
+### Part 2: Download catalogue data
+
+Download the catalogue data of a corpus of 1000 entries or less and open the file in your preferred application for working with tabular data
+
+### Part 3: 
+
+
+
+
+
