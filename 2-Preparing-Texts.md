@@ -31,6 +31,7 @@ This session following from the [preceding one](1-Finding-Texts) on sources of o
 * [Regex tutorial](https://regexone.com/) from RegexOne
 * [Regex cheatsheet](https://cheatography.com/davechild/cheat-sheets/regular-expressions/) or [Quick start](https://www.rexegg.com/regex-quickstart.html)
 * [Regex 101 Tester](https://regex101.com/)
+* [Regexr Regex Tester](https://regexr.com/)
 
 ## Exercise
 
