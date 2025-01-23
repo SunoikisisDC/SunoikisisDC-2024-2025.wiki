@@ -49,6 +49,12 @@ This exercises follows on from the demonstration on cleaning bibliographic recor
 1. Reorder the author fields so they are firstname(s) surname rather than surname, firstname(s), eg *Plotnick, Rachel* becomes *Rachel Plotnick*
 1. Now try to create the original order using regular expressions. Are there any pitfalls with this?
 
+If you want to use Python but don't have it installed, there is are online, Python-specific regex testers, such as [https://pythex.org/](https://pythex.org/). You can also run Python in various online environments, such as [Google Colab](https://colab.research.google.com/) (requires a Google account).
+
+If you want to install Python on your laptop, you need to install Python 3. There are two main options, the first being a bit easier:
+1. Install [Anaconda](https://www.anaconda.com/download) for your operating system. The advantage here is that you get Jupyter Notebook as part of Anaconda. Note that Anaconda becomes your main way of installing Python libraries.
+1. Install Python from [Python itself](https://www.python.org/downloads/). You will then need to install Jupyter Notebook separately. With this version of Python you install libraries using the `pip` command, which in this case would be `pip3 install notebook`, run from the command line. If you're not familiar with the command line, and don't want to learn it, the Anaconda option above allows you to avoid it.
+
 **Optional exercise #2**
 
 1. Download a linguistically annotated text, either from the Diorisis corpus, or from the [Perseus Ancient Greek and Latin Treebank](https://github.com/PerseusDL/treebank_data) (e.g. [Aesop 1–8](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/AGDT2/corpus/stableannotations/Aesop/Aesop_1-8/text_1st_annotator_1-8.xml) (direct link; right-click to download)).
