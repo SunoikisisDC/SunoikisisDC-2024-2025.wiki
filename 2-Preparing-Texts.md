@@ -43,7 +43,7 @@ For this exercise, you will need a text editor that handless Regular Expressions
 
 **Optional exercise #1**
 
-This exercises follows on from the demonstration on cleaning bibliographic records. The files used in the session are in [this folder[(https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/tree/main/Code).
+This exercises follows on from the demonstration on cleaning bibliographic records. The files used in the session are in [this folder](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/tree/main/Code).
 
 Using VS Code, a text editor of your choice, or Python, edit the file `sample-bibliography.bib` to:
 1. Delete lines containing fields not always present in all the records (such as `lccn` and `edition`).
