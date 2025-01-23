@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/Or-SaNznWz0
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-2-Cleaning-Texts.pdf) (PDF)
 
 ## Outline
 
