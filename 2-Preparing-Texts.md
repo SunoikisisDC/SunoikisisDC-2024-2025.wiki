@@ -51,7 +51,7 @@ Using VS Code, a text editor of your choice, or Python, edit the file `sample-bi
 1. Reorder the author fields so they are firstname(s) surname rather than surname, firstname(s), eg *Plotnick, Rachel* becomes *Rachel Plotnick*
 1. Now try to create the original order using regular expressions. Are there any pitfalls with this?
 
-If you want to use Python but don't have it installed, there is are online, Python-specific regex testers, such as [https://pythex.org/](https://pythex.org/). You can also run Python in various online environments, such as [Google Colab](https://colab.research.google.com/) (requires a Google account).
+If you want to use Python but don't have it installed, there are online, Python-specific regex testers, such as [https://pythex.org/](https://pythex.org/). You can also run Python in various online environments, such as [Google Colab](https://colab.research.google.com/) (requires a Google account).
 
 If you want to install Python on your laptop, you need to install Python 3. There are two main options, the first being a bit easier:
 1. Install [Anaconda](https://www.anaconda.com/download) for your operating system. The advantage here is that you get Jupyter Notebook as part of Anaconda. Note that Anaconda becomes your main way of installing Python libraries.
