@@ -55,7 +55,7 @@ If you want to use Python but don't have it installed, there is are online, Pyth
 
 If you want to install Python on your laptop, you need to install Python 3. There are two main options, the first being a bit easier:
 1. Install [Anaconda](https://www.anaconda.com/download) for your operating system. The advantage here is that you get Jupyter Notebook as part of Anaconda. Note that Anaconda becomes your main way of installing Python libraries.
-1. Install Python from [Python itself](https://www.python.org/downloads/). You will then need to install Jupyter Notebook separately. With this version of Python you install libraries using the `pip` command, which in this case would be `pip3 install notebook`, run from the command line. If you're not familiar with the command line, and don't want to learn it, the Anaconda option above allows you to avoid it.
+1. Install Python from [Python itself](https://www.python.org/downloads/). You will then need to install Jupyter Notebook separately. With this version of Python you install libraries using the `pip` command, which in this case would be `pip3 install notebook`, run from the command line. If you're not familiar with the command line, and don't want to learn it, the Anaconda option above allows you to avoid it. There are many [pip tutorials](https://python.land/virtual-environments/installing-packages-with-pip); if it seems complicated...it is.
 
 **Optional exercise #2**
 
