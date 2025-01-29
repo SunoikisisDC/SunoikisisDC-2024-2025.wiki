@@ -30,6 +30,7 @@ This sessions introduces theory and practice of various digital methods for the 
 * Justin A. Stover & Mike Kestermont. 2016. “The Authorship of the _Historia Augusta_: Two new computational studies.” _BICS_ 59.2, pp. 140-157. Available: https://doi.org/10.1111/j.2041-5370.2016.12043.
 * Michaela Mahlberg & Catherine Smith. 2012. "Dickens, the suspended quotation and the corpus", _Language and Literature: International Journal of Stylistics_, 21.1, 51-65. Available: https://journals.sagepub.com/doi/pdf/10.1177/0963947011432058.
 * Marton Ribary & Barbara McGillivray. 2020. "A Corpus Approach to Roman Law Based on Justinian's Digest", _Informatics_, 7.4. Available: https://www.mdpi.com/2227-9709/7/4/44.
+* Martina Astrid Rodda. 2024. "Reconsidering the computer’s role in literary studies through Levison 1964" _Bulletin of the Institute of Classical Studies_ 67-1 (June 2024): 3–8. DOI: https://doi.org/10.1093/bics/qbae013 
 * Martin Wynne (ed.). c. 2005. _Developing Linguistic Corpora: a Guide to Good Practice_, AHDS Guides to Good Practice (Oxford: Oxbow Books). Available: https://icar.cnrs.fr/ecole_thematique/contaci/documents/Baude/wynne.pdf.
 * Vaclav Brezina. 2018. _Statistics in Corpus Linguistics: A Practical Guide_ (Cambridge: CUP).
 
