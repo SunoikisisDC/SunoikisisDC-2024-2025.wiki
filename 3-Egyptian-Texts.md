@@ -39,7 +39,7 @@ This session introduces basic digital tools and instruments used to decipher and
 * [Arethusa](https://www.perseids.org/tools/arethusa/app/)
 * [THOT data model](http://bartoc.org/en/node/18674)
 * [Digital Rosetta Stone Project](https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/)
-* [[The Rosetta Stone Online](http://rosettastone.hieroglyphic-texts.net/)](http://rosettastone.hieroglyphic-texts.net)
+* [The Rosetta Stone Online](http://rosettastone.hieroglyphic-texts.net/)
 * [Persons and Names of the Middle Kingdom and early New Kingdom project, see especially the 'tools' section](https://pnm.uni-mainz.de/5/info/Useful+resources+and+related+tools)
 
 ## Exercise
