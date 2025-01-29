@@ -53,4 +53,19 @@ This session discusses linguistic approaches to studying the language and text o
 
 ## Exercise
 
-tba
+### I PapyGreek Search
+In Ancient Greek, nouns, pronouns and adjectives have gender; they are either masculine, feminine or neuter. Personal pronouns express gender only in the third person (‘he’ or ‘she’, or ‘it’, which is also used for children; in plural ‘they’, gender distinction also exists, unlike in English). In their article, Henriksson & Vierros (2025) looked into feminine first person pronouns using the PapyGreek Search. This is only possible with the manually annotated papyri, where the annotator has added the gender information, even though Greek language does not mark the gender with this pronoun. They use this saved search: [https://papygreek.com/search/190](https://papygreek.com/search/190), that you can try out and browse the results.
+* By modifying the above search, compare the number of feminine and masculine first person pronouns (the reason for the huge difference is mentioned in the article). The question mark next to ‘Search’ will provide a User guide.
+* By further modifying the search, find the second person pronouns in singular and plural (hint: first remove the lemma ἐγώ ‘I’, then change the person from ‘1’ to ‘2’ and ‘s’ means singular, that can be changed to ‘p’ plural). Make a small table with frequencies of different personal pronoun attestations divided by gender. [NB. 3rd person does not give many hits; this is because a separate pronoun is usually used for this purpose, lemma=αὐτός, which lacks the marking of person number)
+* Add the syntactic relation feature in the same search and see how many of the pronouns appear as objects (relation=OBJ) and how many as subjects (relation=SBJ)
+* Try also the above queries without any gender distinctions!
+
+### II Optional KTB search
+Ancient Greek word order allows for a lot of freedom in the ordering of subject, object, and verb, which can appear in any configuration in the sentence. In KTB, there are facets which record the position of these elements and calculate the counts of sentences that exhibit any individual ordering pattern. Using the platform, we can observe whether there are noticeable differences in the position of the subject relative to the verb between texts from Literary Greek, on one hand, and papyrological materials, on the other. 
+* From the _Metadata_ section, select the corpus papygreek_letters
+* Expand the _Subject_ section and select “Pronoun” from the _B W O Subjects PoS_ facet
+* Once you have applied this facet and the results have been loaded, expand the _Order patterns_ section and look at the counts in the _Subject Verb_ facet. Using them, calculate what percentage of the sentences have the subject preceding the verb, and in what percentage it is the opposite. 
+* Repeat the same for the corpus “literature_prose” (hint: you can deselect “papygreek_letters” and select the other corpus from the _Metadata_ section without changing the other selected facets). Are the percentages different? Why do you think that is?
+* Now try changing the part of speech of the subject to “Noun”. How do the results change?
+
+
