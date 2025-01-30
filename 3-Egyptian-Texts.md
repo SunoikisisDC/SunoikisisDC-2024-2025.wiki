@@ -1,4 +1,7 @@
-# Working with Egyptian texts
+# THIS SESSION IS CANCELLED
+with apologies for the short notice
+
+## Working with Egyptian texts
 
 ### SunoikisisDC Digital Classics: Session 3
 
@@ -6,7 +9,7 @@
 
 **Convenors**: Eliese-Sophia Lincke (Freie Universität Berlin), Franziska Naether (Leipzig)
 
-**Youtube link**: https://youtu.be/zelmcZmoa7E
+**Youtube link**: CANCELLED <!--https://youtu.be/zelmcZmoa7E-->
 
 **Slides**: tba
 
