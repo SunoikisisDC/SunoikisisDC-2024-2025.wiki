@@ -46,7 +46,7 @@ In preparation for this session, please [create an account on Wikipedia](https:/
 
 ## Exercise
 
-**NB:** If you are in or from a place where editing Wikipedia is prohibited or dangerous, please **DO NOT** attempt the Wikipedia exercise. An alternative exercise involving the [Digital Classicist Wiki](https://wiki.digitalclassicist.org/Main_Page) can be found in [this page](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Editing-MediaWiki-and-the-Digital-Classicist-Wiki).
+**NB:** If you are in or from a place where editing Wikipedia is prohibited or dangerous, please **DO NOT** attempt the Wikipedia exercise. An alternative exercise involving the [Digital Classicist Wiki](https://wiki.digitalclassicist.org/Main_Page) can be found in [this page](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Editing-MediaWiki-and-the-Digital-Classicist-Wiki). Editing from a VPN is blocked on Wikipedia, so please keep that in mind when considering your safety and security.
 
 1. If you do not already have one, create an account on [Wikipedia](https://en.wikipedia.org/wiki/Main_Page). Before you start the main exercise, if you have created a new WP account, you should spend a bit of time looking for typos, unclear phrases, incorrect punctuation, or other very small and uncontroversial things you can correct. Once you have a dozen small edits under your belt, your account is less likely to be flagged as suspicious.
 
