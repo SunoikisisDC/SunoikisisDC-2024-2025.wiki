@@ -1,15 +1,12 @@
-# THIS SESSION IS CANCELLED
-with apologies for the short notice
-
 ## Working with Egyptian texts
 
 ### SunoikisisDC Digital Classics: Session 3
 
-**Date**: Thursday January 30, 2025. 16:00-17:30 GMT.
+**Date**: Thursday January 30, 2025. 16:00-17:30 GMT. (**Postponed**)
 
 **Convenors**: Eliese-Sophia Lincke (Freie Universität Berlin), Franziska Naether (Leipzig)
 
-**Youtube link**: CANCELLED <!--https://youtu.be/zelmcZmoa7E-->
+**Youtube link**: TBA
 
 **Slides**: tba
 
