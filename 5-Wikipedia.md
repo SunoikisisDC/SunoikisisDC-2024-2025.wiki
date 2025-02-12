@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/m_Hs5uwYCsk
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/blob/main/Slides/Spring-5-Wikipedia.pdf) (PDF)
 
 ## Outline
 
