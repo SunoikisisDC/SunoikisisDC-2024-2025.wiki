@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/xNihExxxOy0
 
-**Slides**: tba
+**Slides**: https://docs.google.com/presentation/d/1aGYMJXoeCjgYSCRq5gKeLcr1hLZXnl2Zv0dKqE-bxyc/edit?usp=sharing
 
 ## Outline
 
@@ -42,4 +42,17 @@ This sessions introduces theory and practice of various digital methods for the 
 
 ## Exercise
 
-tba
+Try it out for yourself now in Voyant Tools!
+1.	First pick a text or group of texts to work with.  Your text(s) must be digital and either in plain text, HTML, XML, PDF, RTF, or Word format.  You might consider using the Diorisis Ancient Greek Corpus, or texts from the Oxford Text Archive (not from the OTA Legacy Collection!), or texts of your own.  Voyant also has some texts available to load in.  Keep in mind that distant reading tools like Voyant work best with corpora made out of many texts, so ideally pick several texts or an especially long, segmented one.  Try to choose texts by the same author, or texts written in the same language in the same period.
+2.	Once you have selected your texts, download them, and then load them into Voyant.  Try experimenting with the various analysis tools to answer the questions below:
+•	What are the most common words in your text(s)?  Are they what you expected?  If you provide stop words, do your results change?
+•	If you uploaded several texts (or a segmented text), do you notice any patterns in the distinctive words discovered for each text or segment?
+•	What are the differences between the Collocates, Links, and TermsBerry tools?
+•	Are there any repeated segments across your text(s)?  Why do you think they might be repeated?  Or if there are none – why potentially are there none?
+•	What is the most readable text (or segment)?  How did they calculate this readability metric?
+3.	Now reflect on this process.  Consider the questions below:
+•	What did distant reading tell you that close reading could not?
+•	Are there any types of texts that you think Voyant could not handle?  Are there any research questions where Voyant might not be useful?
+•	Which tool or visualization did you personally find the most useful and why?
+•	Did you have any difficulties using any of the tools?  Were you able to determine why?
+•	Do you feel equipped to understand the metrics in Voyant tools?
