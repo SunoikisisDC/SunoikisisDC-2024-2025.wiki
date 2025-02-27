@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/xNihExxxOy0
 
-**Slides**: https://docs.google.com/presentation/d/1aGYMJXoeCjgYSCRq5gKeLcr1hLZXnl2Zv0dKqE-bxyc/edit?usp=sharing
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-6-Analysing-Text.pdf) (PDF)
 
 ## Outline
 
