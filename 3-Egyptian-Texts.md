@@ -2,11 +2,11 @@
 
 ### SunoikisisDC Digital Classics: Session 3
 
-**Date**: Thursday January 30, 2025. 16:00-17:30 GMT. (**Postponed**)
+**Date**: Rescheduled for Tuesday March 18, 2025. 15:00-16:30 GMT. 
 
 **Convenors**: Eliese-Sophia Lincke (Freie Universität Berlin), Franziska Naether (Leipzig)
 
-**Youtube link**: TBA
+**Youtube link**: https://youtu.be/XST2LNGv4_0
 
 **Slides**: tba
 
@@ -57,4 +57,3 @@ This session introduces basic digital tools and instruments used to decipher and
 * Go to the [visual alignment](https://rosetta-stone.dh.uni-leipzig.de/rs/the-digital-rosetta-stone/visual-alignment/) on the Digital Rosetta Stone. 
 * Hover over a line on the photograph. A transliteration of the line will appear, and matching passages in the other versions of the text will also be displayed. Click on a line to go to the aligned translation.
 * Do this for several different lines. What words align perfectly? What words align imperfectly, or not at all? What words are missing across the texts? What is the overall percentage of matches? Are there any differences you can see between the various versions of the text?
-
