@@ -67,12 +67,17 @@ Update the number of results per page to 1000 to view all search results.
 
 ### Part 2: Download catalogue data
 
-Download the catalogue data of a corpus of 1000 entries or less and open the file in your preferred application for working with tabular data
+Download the catalogue data of a corpus of 1000 entries or less and open the file in your preferred application for working with tabular data (Excel, OpenRefine, etc.)
 
 ### Part 3: 
 
 1. Review your downloaded search results and evaluate the different types of information contained in the table
-2. Visualise the dataset by cross-referencing at least two types of entities
+2. Visualise the dataset by cross-referencing at least two types of entities, for example:
+ * provenience and period
+ * period and material
+ * material and object type
+ * object type and genre
+ * ….and so on
 3. Create a visualisation using either charts, graphs or maps
 
 ### Part 4 (optional):
