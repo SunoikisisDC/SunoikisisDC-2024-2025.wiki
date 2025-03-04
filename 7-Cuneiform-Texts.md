@@ -44,10 +44,23 @@ Session exercises will introduce you to different workflows for searching and fi
 
 ### Part 1: Search workflows
 
-1. Search for artifacts from the collections table
-2. Search for artifacts from the regions table
-3. Search for artifacts from the publications table
-4. Try out other search flows
+1. Use the standard search function
+ * Go to [https://cdli.mpiwg-berlin.mpg.de/search](https://cdli.mpiwg-berlin.mpg.de/search)
+ * Search for "stone" or something else
+2. Search for artifacts from the collections index
+ * Go to [https://cdli.mpiwg-berlin.mpg.de/collections/](https://cdli.mpiwg-berlin.mpg.de/collections/)
+ * Search for "Liagre Böhl"
+ * Then click "Related artifacts" link
+3. Search for artifacts from the regions index
+ * Go to [https://cdli.mpiwg-berlin.mpg.de/regions/](https://cdli.mpiwg-berlin.mpg.de/regions/)
+ * Choose a region from the list
+ * Choose a provenience from the list
+ * Then click on "Related artifacts" link
+4. Search for artifacts from the publications index
+ * Go to [https://cdli.mpiwg-berlin.mpg.de/publications/](https://cdli.mpiwg-berlin.mpg.de/publications/)
+ * Search for “Molina”
+ * Click on "Molina2005Nisaba9"
+ * Click on "Full search results"
 
 In each case, use search filters on the left-hand side of the search results interface to narrow down your search results to 1000 or less.
 Update the number of results per page to 1000 to view all search results.
