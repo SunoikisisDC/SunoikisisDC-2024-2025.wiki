@@ -36,6 +36,7 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
 * Cuneiform Digital Library Initiative (CDLI). https://cdli.ucla.edu/.
 * Database of Neo-Sumerian Texts (BDTNS). http://bdtns.filol.csic.es/.
 * Open Richly Annotated Cuneiform Corpus (ORACC). http://oracc.museum.upenn.edu/.
+* Electronic Babylonian Library (eBL). http://ebl.lmu.de/.
 * Rattenborg, Rune, Carolin Johansson, Seraina Nett, Gustav Ryberg Smidt, and Jakob Andersson. 2021. "Cuneiform Inscriptions Geographical Site Index (CIGS)". Zenodo. https://doi.org/10.5281/zenodo.4960710.
 * State Archives of Assyria Online (SAAo). http://oracc.museum.upenn.edu/saao/.
 
