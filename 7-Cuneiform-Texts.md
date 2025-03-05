@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/QnQBRC_mzEQ
 
-**Slides**: [Slides - 7 - Cuneiform Texts](https://docs.google.com/presentation/d/1JP-4HSoFlBU_NkJ8NNJ-ro2HcDV6hk0dPHsgwFckzwU/) (only available from 1 March)
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-7-Cuneiform.pdf) (PDF) (also in [GooglePresent](https://docs.google.com/presentation/d/1JP-4HSoFlBU_NkJ8NNJ-ro2HcDV6hk0dPHsgwFckzwU/))
 
 ## Outline
 
