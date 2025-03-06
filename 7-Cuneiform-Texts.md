@@ -33,12 +33,12 @@ Cuneiform is a writing system used for over 3000 years to record texts in multip
 
 ## Resources
 
-* Cuneiform Digital Library Initiative (CDLI). https://cdli.ucla.edu/.
-* Database of Neo-Sumerian Texts (BDTNS). http://bdtns.filol.csic.es/.
-* Open Richly Annotated Cuneiform Corpus (ORACC). http://oracc.museum.upenn.edu/.
-* Electronic Babylonian Library (eBL). http://ebl.lmu.de/.
-* Rattenborg, Rune, Carolin Johansson, Seraina Nett, Gustav Ryberg Smidt, and Jakob Andersson. 2021. "Cuneiform Inscriptions Geographical Site Index (CIGS)". Zenodo. https://doi.org/10.5281/zenodo.4960710.
-* State Archives of Assyria Online (SAAo). http://oracc.museum.upenn.edu/saao/.
+* Cuneiform Digital Library Initiative (CDLI). https://cdli.ucla.edu/
+* Database of Neo-Sumerian Texts (BDTNS). http://bdtns.filol.csic.es/
+* Open Richly Annotated Cuneiform Corpus (ORACC). http://oracc.museum.upenn.edu/
+* Electronic Babylonian Library (eBL). https://www.ebl.lmu.de/
+* Rattenborg, Rune, Carolin Johansson, Seraina Nett, Gustav Ryberg Smidt, and Jakob Andersson. 2021. "Cuneiform Inscriptions Geographical Site Index (CIGS)". Zenodo. https://doi.org/10.5281/zenodo.4960710
+* State Archives of Assyria Online (SAAo). http://oracc.museum.upenn.edu/saao/
 
 ## Exercise
 Session exercises will introduce you to different workflows for searching and filtering data from the [Cuneiform Digital Library Initiative](https://cdli.ucla.edu/), downloading search results in various formats, and trying out basic visualisations of the acquired data. Advanced users may also be introduced to more complex datasets for linguistic and social network analysis.
