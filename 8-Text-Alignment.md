@@ -63,7 +63,7 @@ Use translation alignment to see if you can read a text in a language you don’
 4. Try to recognize and align larger chunks, e.g. expressions or sentences.
 5. See how far you can get!   
 
-You may use the texts recommended [in the session page](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/tree/main/Code/translation_alignment), and then check your results against [their aligned versions}(https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/wiki/8-Text-Alignment#available-aligned-texts).  
+You may use the texts recommended [in the session page](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/tree/main/Code/translation_alignment), and then check your results against [their aligned versions](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/wiki/8-Text-Alignment#available-aligned-texts).  
 
 Think about these questions: 
 1. What level of granularity in your alignments did you manage to achieve? Line or word, or larger chunks? Why do you think that is?
