@@ -31,12 +31,16 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 * T. Yousef, Translation Alignment Applied to Classical Languages (2023). PhD Thesis, University of Leipzig. Available: http://dx.doi.org/10.13140/RG.2.2.15623.57764.
 * Yousef, Tariq, and Stefan Janicke. 2020. “A Survey of Text Alignment Visualization.” IEEE Transactions on Visualization and Computer Graphics PP (October):1–1. https://doi.org/10.1109/TVCG.2020.3028975.
 
-## Resources
+##  Other Resources
 
-* Bibliotheca Augustana: https://www.hs-augsburg.de/~harsch/a_index.html#fr
 * "Translation Alignment" in the _Digital Classicist Wiki_. https://wiki.digitalclassicist.org/Translation_alignment
-* [Ugarit iAligner](https://ugarit.ialigner.com/)
 * Dictionary of Ancient Greek and Latin: https://logeion.uchicago.edu/ 
+* AntConc: https://www.laurenceanthony.net/software/antconc/ 
+* Alpheios Standalone Text Alignment: https://alignment.alpheios.net/ 
+* Ugarit Editor: https://ugarit.ialigner.com/ 
+* Ugarit automatic alignment (demo): http://ugarit-aligner.com/ 
+* iAligner: https://ialigner.com/  
+* Beyond Translation: https://beyond-translation.scaife-viewer.org/
 
 ### Available aligned texts
 
@@ -49,10 +53,9 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 * _Hafez_ aligned by word against English in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-far1-hemis:1.1?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-english-word-alignment-temp) 
 *  _Hafez_ aligned by word against German in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-ger1-hemis:1.3?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-german-word-alignment-temp) 
 
-### Texts in various languages in machine-readable format 
-
-
 ## Exercise
 
+#### Option 1
 
-tba
+
+#### Option 2
