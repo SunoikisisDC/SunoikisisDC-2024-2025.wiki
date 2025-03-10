@@ -29,6 +29,7 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 * T. Yousef, C. Palladino, F. Shamsian, A. d’Orange Ferreira, M. Ferreira dos Reis (2022). "An automatic model and Gold Standard for translation alignment of Ancient Greek". _Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)_, Marseille, 20-25 June, 5894–5905. URL: http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.634.pdf
 * C. Palladino, M. Foradi, T. Yousef (2021). "Translation alignment for Historical Language Learning. A case study." _DHQ_ 15.3. Available: http://www.digitalhumanities.org/dhq/vol/15/3/000563/000563.html
 * T. Yousef, Translation Alignment Applied to Classical Languages (2023). PhD Thesis, University of Leipzig. Available: http://dx.doi.org/10.13140/RG.2.2.15623.57764.
+* Yousef, Tariq, and Stefan Janicke. 2020. “A Survey of Text Alignment Visualization.” IEEE Transactions on Visualization and Computer Graphics PP (October):1–1. https://doi.org/10.1109/TVCG.2020.3028975.
 
 ## Resources
 
