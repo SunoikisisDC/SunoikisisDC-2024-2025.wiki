@@ -44,7 +44,8 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 * _Iliad_ aligned by sentence against an English Translation in the [Beyond Translation Project](https://beyond-translation.scaife-viewer.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.7?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ailiad-sentence-alignment-crane)
 * _Iliad_ in Persian and Kurdish (alignment in spreadsheet): https://zenodo.org/records/8318111. 
 * Book 1 of the _Odyssey_ aligned by word on [Alpheios](https://beyond-translation.scaife-viewer.org/reader/urn:cts:latinLit:phi0428.phi001.dll-ed-lat1:1?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Abalex-alignment)
-* Propertius, aligned by word on [Alpheios](https://www.alpheios.net/alpheios-texts/Perseus.text.1999.02.0066/book1_poem1.html) 
+* Propertius Elegy 1, aligned by word on [Alpheios](https://www.alpheios.net/alpheios-texts/Perseus.text.1999.02.0066/book1_poem1.html) 
+* De Bello Alexandrino, aligned by word by Valeria Irene Boano on [Ugarit](https://ialigner.com/ugarit/userProfile.php?userid=143818&tgid=14779)
 * _Hafez_ aligned by word against English in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-far1-hemis:1.1?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-english-word-alignment-temp) 
 *  _Hafez_ aligned by word against German in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-ger1-hemis:1.3?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-german-word-alignment-temp) 
 
