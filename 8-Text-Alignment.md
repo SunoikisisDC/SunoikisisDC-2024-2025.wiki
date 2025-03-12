@@ -52,6 +52,7 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 * De Bello Alexandrino, aligned by word by Valeria Irene Boano on [Ugarit](https://ialigner.com/ugarit/userProfile.php?userid=143818&tgid=14779)
 * _Hafez_ aligned by word against English in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-far1-hemis:1.1?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-english-word-alignment-temp) 
 *  _Hafez_ aligned by word against German in [Beyond Translation](https://beyond-translation.scaife-viewer.org/reader/urn:cts:farsiLit:hafez.divan.perseus-ger1-hemis:1.3?mode=alignments&rs=urn%3Acite2%3Ascaife-viewer%3Aalignment.v1%3Ahafez-farsi-german-word-alignment-temp) 
+* _Eneados_ aligned by word with _Aeneid_ on [Ugarit](https://ugarit.ialigner.com/text.php?id=46707)
 
 ## Exercise
 
