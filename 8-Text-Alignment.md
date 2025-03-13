@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/qpT-TgyqSVw
 
-**Slides**: [Google Slides](https://docs.google.com/presentation/d/1965DeWnotnEn5kzA7p6RC3nrIHP6xJ6KAEC1lajGkGo/edit?usp=sharing); PDF TBA.
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-8-Text-Alignment.pdf) (PDF)
 
 ## Outline
 
