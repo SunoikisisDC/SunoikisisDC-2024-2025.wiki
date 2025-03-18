@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/XST2LNGv4_0
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-3-Egyptian-Texts.pdf) (PDF)
 
 ## Outline
 
