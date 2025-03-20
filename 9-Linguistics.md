@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/A4Pc2cm3bjA
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/raw/main/Slides/Spring-9-Linguistics.pdf) (PDF)
 
 ## Outline
 
