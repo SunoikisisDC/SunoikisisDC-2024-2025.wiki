@@ -20,6 +20,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 
 Individual session pages list bibliographies on each topic. For general, introductory readings on digital classics see the long list below (more recent works are likely to be more useful and relevant):
 
+* _ Representing the Ancient World through Data_ (2024). Edited by Paola Marongiu, Patrick J. Burns, Andrea Farina, Martina Astrid Rodda. _Journal of Open Humanities Data_ collected issue.  Available: https://openhumanitiesdata.metajnl.com/collections/representing-the-ancient-world
 * _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_ (2023). Edited by Chiara Palladino, Gabriel Bodard. London: Ubiquity Press. Available: https://doi.org/10.5334/bcv
 * _Capturing the Senses: Digital Methods for Sensory Archaeologies_ (2023). Edited by Eleanor Betts, Giacomo Landeschi. Quantitative Methods in the Humanities and Social Sciences. Springer Cham. Available: https://doi.org/10.1007/978-3-031-23133-9
 * _Digital Editions of Historical Fragmentary Texts_ (2021). Edited by Monica Berti. Digital Classics Books, Band 5. Heidelberg: Propylaeum. Available: https://doi.org/10.11588/propylaeum.898
