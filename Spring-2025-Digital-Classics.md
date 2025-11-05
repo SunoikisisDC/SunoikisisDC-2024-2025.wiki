@@ -28,7 +28,7 @@ Individual session pages list bibliographies on each topic. For general, introdu
 * _DATAM: Digital Approaches to Teaching the Ancient Mediterranean_ (2020). Edited by Sebastian Heath. Digital Press Books 16. Available: https://doi.org/10.31356/dpb016
 * _Digitale Altertumswissenschaften: Thesen und Debatten zu Methoden und Anwendungen_ (2020). Edited by Chronopoulos, Stylianos, Maier, Felix K. & Novokhatko, Anna. Heidelberg: Propylaeum (Digital Classics Books, 4). DOI: https://doi.org/10.11588/propylaeum.563
 * _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available: https://doi.org/10.1515/9783110599572
-* _Digital Classics and Ancient History_, edited by Rada Varga. _Studia Universitatis Babeș-Bolyai Digitalia_ 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
+* _Digital Classics and Ancient History_, edited by Rada Varga. _Studia Universitatis Babeș-Bolyai Digitalia_ 63.2 (2018). Available: https://doi.org/10.24193/subbdigitalia.2018.2
 * _Crossing Experiences in Digital Epigraphy: From Practice to Discipline_ (2018). Edited by Annamaria De Santis and Irene Rossi. De Gruyter. Available: https://doi.org/10.1515/9783110607208
 * _Digital Classics Outside the Echo-Chamber_ (2016). Edited by Gabriel Bodard & Matteo Romanello. London: Ubiquity Press. DOI: https://doi.org/10.5334/bat
 * _Digital Approaches and the Ancient World_, edited by Gabriel Bodard, Yanne Broux & Ségolène Tarte. _BICS_ 59-2 (2016). Available: http://onlinelibrary.wiley.com/doi/10.1111/bics.2016.59.issue-2/issuetoc
