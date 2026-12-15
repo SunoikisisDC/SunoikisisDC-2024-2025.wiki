@@ -23,7 +23,7 @@ This session introduces the topic of Text Alignment, particularly focusing on th
 
 ## Further readings
 
-* Tariq Yousef, Chiara Palladino, and Farnoosh Shamsian. 2023. [Classical Philology in the Time of AI: Exploring the Potential of Parallel Corpora in Ancient Language](https://aclanthology.org/2023.alp-1.21). In Proceedings of the Ancient Language Processing Workshop, pages 179–192, Varna, Bulgaria. INCOMA Ltd., Shoumen, Bulgaria.
+* Tariq Yousef, Chiara Palladino, and Farnoosh Shamsian. 2023. “Classical Philology in the Time of AI: Exploring the Potential of Parallel Corpora in Ancient Language.” In _Proceedings of the Ancient Language Processing Workshop_, pages 179–192, Varna, Bulgaria. INCOMA Ltd., Shoumen, Bulgaria. https://aclanthology.org/2023.alp-1.21
 * Palladino, C., Shamsian, F. & Yousef, T., (2022) “Using Parallel Corpora to Evaluate Translations of Ancient Greek Literary Texts. An Application of Text Alignment for Digital Philology Research”, *Journal of Computational Literary Studies* 1(1). Available: https://doi.org/10.48694/jcls.100
 * Bushnell, M. (2021). "Reconstructing Gavin Douglas’s Translation Practice in the Eneados Using a Corpus Linguistic-Based Method", DHBenelux 3, pp. 1-25. Available: https://journal.dhbenelux.org/journal/issues/003/article-16-Bushnell.pdf.
 * T. Yousef, C. Palladino, F. Shamsian, A. d’Orange Ferreira, M. Ferreira dos Reis (2022). "An automatic model and Gold Standard for translation alignment of Ancient Greek". _Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)_, Marseille, 20-25 June, 5894–5905. URL: http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.634.pdf
